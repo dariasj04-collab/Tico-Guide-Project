@@ -60,49 +60,215 @@
 
             <div class="hero__search block">
                 <h2 class="heading--h4">¿Qué querés descubrir?</h2>
-              <form class="form" action="#" method="post">
+                <form class="form" action="#" method="post">
 
-                        <div class="form__field">
-                            <label class="eyebrow" for="interes">Interés</label>
-                            <select name="interes" id="interes">
-                                <option value="" selected disabled>Elegí una opción</option>
-                                <option value="Naturaleza">Naturaleza</option>
-                                <option value="Aventura">Aventura</option>
-                                <option value="Playa">Playa</option>
-                                 <option value="Cultura">Cultura</option>
-                            </select>
-                        </div>
-                        <div class="form__field">
-                            <label class="eyebrow" for="region">Región</label>
-                            <select name="region" id="region">
-                                <option value="" selected disabled>Elegí una opción</option>
-                                <option value="Toda Costa Rica">Toda Costa Rica</option>
-                                <option value="Valle Central">Valle Central</option>
-                                <option value="Caribe">Caribe</option>
-                            </select>
-                        </div>
-                        <div class="form__field">
-                            <label class="eyebrow" for="duracion">Duración</label>
-                            <select name="duracion" id="duracion">
-                                <option value="" selected disabled>Elegí una opción</option>
-                                <option value="3–5 días">3–5 días</option>
-                                <option value="7 días">7 días</option>
-                                <option value="14 días">14 días</option>
-                            </select>
-                        </div>
-                       <!--Preguntar a pedro sobre envolver el form en un search por el button que es un search-->
-                        <button class="btn btn--green" type="submit">Buscar<i
-                                class="ri-arrow-right-long-line"></i></button>
-                    </form>
+                    <div class="form__field">
+                        <label class="eyebrow" for="interes">Interés</label>
+                        <select name="interes" id="interes">
+                            <option value="" selected disabled>Elegí una opción</option>
+                            <option value="Naturaleza">Naturaleza</option>
+                            <option value="Aventura">Aventura</option>
+                            <option value="Playa">Playa</option>
+                            <option value="Cultura">Cultura</option>
+                        </select>
+                    </div>
+                    <div class="form__field">
+                        <label class="eyebrow" for="region">Región</label>
+                        <select name="region" id="region">
+                            <option value="" selected disabled>Elegí una opción</option>
+                            <option value="Toda Costa Rica">Toda Costa Rica</option>
+                            <option value="Valle Central">Valle Central</option>
+                            <option value="Caribe">Caribe</option>
+                        </select>
+                    </div>
+                    <div class="form__field">
+                        <label class="eyebrow" for="duracion">Duración</label>
+                        <select name="duracion" id="duracion">
+                            <option value="" selected disabled>Elegí una opción</option>
+                            <option value="3–5 días">3–5 días</option>
+                            <option value="7 días">7 días</option>
+                            <option value="14 días">14 días</option>
+                        </select>
+                    </div>
+                    <button class="btn btn--green" type="search">Buscar<i class="ri-arrow-right-long-line"></i></button>
+                </form>
 
 
             </div>
         </section>
 
+        <!------------ Destinations Section --------------->
 
 
-    </main>
-    <footer></footer>
+        <section class="destinations section">
+            <div class="destinations__block block">
+                <div class="destinations__header">
+                    <span class="eyebrow">Para empezar</span>
+                    <h2>Elegí tu próxima parada</h2>
+                    <p>Una selección de lugares recomendados por viajeros locales.</p>
+                </div>
+                <ul class="destinations__grid">
+                    <li class="destinations__card">
+                        <picture>
+                            <source srcset="media/monteverde.avif" type="image/avif">
+                            <source srcset="media/monteverde.webp" type="image/webp">
+                            <img class="img-radius" src="media/monteverde.jpg" alt="">
+                        </picture>
+                        <div class="destinations__content">
+                            <span class="tag tag--mint">Puntarenas</span>
+                            <h3>Monteverde</h3>
+                            <p>Bosque nuboso · 2–3 días</p>
+                            <a class="destinations__link" href="explora.html">Ver guía del destino <i
+                                    class="ri-arrow-right-long-line"></i></a>
+                        </div>
+                    </li>
+
+                    <li class="destinations__card">
+                        <picture>
+                            <source srcset="media/puerto-viejo.avif" type="image/avif">
+                            <source srcset="media/puerto-viejo.webp" type="image/webp">
+                            <img class="img-radius" src="media/puerto-viejo.jpg" alt="">
+                        </picture>
+                        <div class="destinations__content">
+                            <span class="tag tag--pink">Limón</span>
+                            <h3>Puerto Viejo</h3>
+                            <p>Caribe y cultura · 3–4 días</p>
+                            <a class="destinations__link" href="explora.html">Ver guía del destino <i
+                                    class="ri-arrow-right-long-line"></i></a>
+                        </div>
+                    </li>
+
+                    <li class="destinations__card">
+                        <picture>
+                            <source srcset="media/la-fortuna-arenal.avif" type="image/avif">
+                            <source srcset="media/la-fortuna-arenal.webp" type="image/webp">
+                            <img class="img-radius" src="media/la-fortuna-arenal.jpg" alt="">
+                        </picture>
+                        <div class="destinations__content">
+                            <span class="tag tag--yellow">Alajuela</span>
+                            <h3>La Fortuna</h3>
+                            <p>Volcán y termales · 2–3 días</p>
+                            <a class="destinations__link" href="explora.html">Ver guía del destino <i
+                                    class="ri-arrow-right-long-line"></i></a>
+                        </div>
+                    </li>
+
+                </ul>
+                <a class="btn btn--outline destinations__more" href="explora.html">
+                    Ver todos los destinos <i class="ri-arrow-right-long-line" aria-hidden="true"></i>
+                </a>
+            </div>
+        </section>
+
+        <!------------ Route Section --------------->
+        
+        <section class="route section">
+            <div class="route__block">
+                <div class="route__carousel">
+                    <picture>
+                        <source srcset="media/teleferico.avif" type="image/avif">
+                        <source srcset="media/teleferico.webp" type="image/webp">
+                        <img class="route__img" src="media/teleferico.jpg" alt="">
+                    </picture>
+                    <picture>
+                        <source srcset="media/tourist.avif" type="image/avif">
+                        <source srcset="media/tourist.webp" type="image/webp">
+                        <img class="route__img" src="media/tourist.jpg" alt="">
+                    </picture>
+                    <picture>
+                        <source srcset="media/avioneta.avif" type="image/avif">
+                        <source srcset="media/avioneta.webp" type="image/webp">
+                        <img class="route__img" src="media/avioneta.jpg" alt="">
+                    </picture>
+                    <div class="route__controls">
+                        <button class="route__arrow" type="button">
+                            <i class="ri-arrow-left-long-line" aria-hidden="true"></i>
+                        </button>
+                        <span class="route__counter">01 / 03</span>
+                        <button class="route__arrow" type="button">
+                            <i class="ri-arrow-right-long-line" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                </div>
+        
+                <div class="route__content">
+                    <span class="eyebrow">Diseñá tu ruta</span>
+                    <h2>Un país pequeño con mucho por recorrer</h2>
+                    <p>Combina playa, montaña, ciudad y bosque según tu tiempo y tu forma de viajar.</p>
+        
+                    <ol class="route__steps">
+                        <li class="route__step route__step--active">
+                            <span class="route__number">01</span>
+                            <div class="route__text">
+                                <h3 class="heading--h4">Guarda tus favoritos</h3>
+                                <p>Reúne los sitios que no querés perderte.</p>
+                            </div>
+                        </li>
+                        <li class="route__step">
+                            <span class="route__number">02</span>
+                            <div class="route__text">
+                                <h3 class="heading--h4">Organiza por días</h3>
+                                <p>Crea una ruta realista según distancias.</p>
+                            </div>
+                        </li>
+                        <li class="route__step">
+                            <span class="route__number">03</span>
+                            <div class="route__text">
+                                <h3 class="heading--h4">Muévete con confianza</h3>
+                                <p>Compara opciones de transporte.</p>
+                            </div>
+                        </li>
+                    </ol>
+        
+                    <a href="planifica.html" class="btn btn--light">
+                        Crear itinerario <i class="ri-arrow-right-long-line" aria-hidden="true"></i>
+                    </a>
+                </div>
+        
+            </div>
+        
+        </section>
+  </main>
+        <!--------------  Footer ---------------->
+        
+        <footer class="footer">
+            <div class="footer__block block">
+                <div class="footer__brand">
+                    <img src="media/tico-guide-logo-footer.svg" alt="">
+                    <h2 class="heading--h3">Tico Guide</h2>
+                    <p>Una guía hecha desde Costa Rica para viajar de forma informada, respetuosa y auténtica.</p>
+                </div>
+        
+                <div class="footer__nav">
+                    <div class="footer__column">
+                        <h3 class="eyebrow">Explora</h3>
+                        <ul class="footer__column-links">
+                            <li><a href="explora.html">Destinos</a></li>
+                            <li><a href="descubre.html">Parques nacionales</a></li>
+                            <li><a href="descubre.html">Gastronomía</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__column">
+                        <h3 class="eyebrow">Planifica</h3>
+                        <ul class="footer__column-links">
+                            <li><a href="planifica.html">Crea tu itinerario</a></li>
+                            <li><a href="muevete.html">Cómo moverse</a></li>
+                            <li><a href="muevete.html">Consejos útiles</a></li>
+                        </ul>
+        
+                    </div>
+        
+                    <div class="footer__column">
+                        <h3 class="eyebrow">Información</h3>
+                        <ul class="footer__column-links">
+                            <li><a href="#">Sobre el proyecto</a></li>
+                            <li><a href="#">Contacto</a></li>
+                            <li><a href="#">Accesibilidad</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </footer>
 
 </body>
 
