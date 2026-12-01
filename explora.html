@@ -49,54 +49,104 @@
             </div>
         </section>
 
-         <!------------ Regions Section --------------->
+        <!------------ Regions Section --------------->
 
-         <section class="regions">
+        <section class="regions">
             <div class="regions__block block">
                 <div class="regions__selectors">
                     <h2>Regiones</h2>
-                    <div class="regions__selector">
+                    <button class="regions__selector regions__selector--active" type="button">
                         <span>01</span>
-                        <p>Valle Central</p>
-                    </div>
-                    <div class="regions__selector">
+                        <span>Valle Central</span>
+                        <i class="ri-arrow-right-long-line" aria-hidden="true"></i>
+                    </button>
+                    <button class="regions__selector" type="button">
                         <span>02</span>
-                        <p>Valle Central <i class="ri-arrow-right-long-line" aria-hidden="true"></i></p>
-                    </div>
-                    <div class="regions__selector">
+                        <span>Pacífico Norte</span>
+                        <i class="ri-arrow-right-long-line" aria-hidden="true"></i>
+                    </button>
+                    <button class="regions__selector" type="button">
                         <span>03</span>
-                        <p>Pacífico Norte <i class="ri-arrow-right-long-line" aria-hidden="true"></i></p>
-                    </div>
-                    <div class="regions__selector">
+                        <span>Pacífico Central</span>
+                        <i class="ri-arrow-right-long-line" aria-hidden="true"></i>
+                    </button>
+                    <button class="regions__selector" type="button">
                         <span>04</span>
-                        <p>Pacífico Sur <i class="ri-arrow-right-long-line" aria-hidden="true"></i></p>
-                    </div>
-                    <div class="regions__selector">
+                        <span>Pacífico Sur</span>
+                        <i class="ri-arrow-right-long-line" aria-hidden="true"></i>
+                    </button>
+                    <button class="regions__selector" type="button">
                         <span>05</span>
-                        <p>Caribe <i class="ri-arrow-right-long-line" aria-hidden="true"></i></p>
-                    </div>
-                    <div class="regions__selector">
+                        <span>Caribe</span>
+                        <i class="ri-arrow-right-long-line" aria-hidden="true"></i>
+                    </button>
+                    <button class="regions__selector" type="button">
                         <span>06</span>
-                        <p>Zona Norte <i class="ri-arrow-right-long-line" aria-hidden="true"></i></p>
-                    </div>
-
+                        <span>Zona Norte</span>
+                        <i class="ri-arrow-right-long-line" aria-hidden="true"></i>
+                    </button>
                 </div>
 
+                
                 <div class="regions__content">
-                    <div class="regions__content-map">
-                        
-
+                    <div class="regions__content-header">
+                        <div>
+                            <p class="eyebrow">Región seleccionada</p>
+                            <h3>Valle Central</h3>
+                        </div>
+                        <p class="eyebrow">01 / 06</p>
                     </div>
-
                     <div class="regions__content-place">
 
+                        <div class="regions__content-map">
+                            <img class="regions__content-img" src="media/mapa-costa-rica-liso.svg" alt="">
+                            <button class="regions__content-mark regions__content-mark--active" type="button">1</button>
+                            <button class="regions__content-mark" type="button">2</button>
+                            <button class="regions__content-mark" type="button">3</button>
+                            <button class="regions__content-mark" type="button">4</button>
+                            <button class="regions__content-mark" type="button">5</button>
+                            <button class="regions__content-mark" type="button">6</button>
+                        </div>
+
+                        <div class="regions__cards">
+                            <img src="media/hero-descubre.jpg"
+                                alt="San José de noche, con las luces de la ciudad y las montañas al fondo">
+                            <div class="regions__cards-body">
+                                <p class="font--p">El corazón urbano del país combina patrimonio, mercados, cafetales y volcanes a poca
+                                    distancia.</p>
+                                <div class="regions__cards-tags">
+                                    <span class="tag tag--mint">San José</span>
+                                    <span class="tag tag--mint">Cartago</span>
+                                    <span class="tag tag--mint">Volcán Poás</span>
+                                </div>
+                                <div class="regions__cards-highlight">
+                                    <p class="eyebrow">Lo que la distingue</p>
+                                    <p>Cultura, café y arquitectura histórica</p>
+                                </div>
+                                <a href="#">Explorar la región <i class="ri-arrow-right-long-line"
+                                        aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="regions__facts">
+                        <div class="regions__fact">
+                            <p class="eyebrow">Zona principal</p>
+                            <p>San José y Cartago</p>
+                        </div>
+                        <div class="regions__fact">
+                            <p class="eyebrow">Ideal para</p>
+                            <p>Ciudad, cultura y volcanes</p>
+                        </div>
+                        <div class="regions__fact">
+                            <p class="eyebrow">Estadía sugerida</p>
+                            <p>2–3 días</p>
+                        </div>
                     </div>
 
                 </div>
-
             </div>
-
-         </section>
+        </section>
 
     </main>
     <footer></footer>
