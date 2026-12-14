@@ -370,11 +370,53 @@ ol {
    flex-direction: column;
    justify-content: center;
 
-   background: linear-gradient(90deg, rgba(20, 52, 42, .88) 0%, rgba(20, 52, 42, .62) 55%, rgba(20, 52, 42, .25) 100%), url("../media/hero-inicio.jpg");
+   background: linear-gradient(90deg, rgba(20, 52, 42, .88) 0%, rgba(20, 52, 42, .62) 55%, rgba(20, 52, 42, .25) 100%), url("../media/hero-inicio.webp");
    background-position: center;
    background-repeat: no-repeat;
    background-size: cover;
    background-color: var(--color-green);
+}
+
+/* Banner per sections */
+
+.hero__background--planifica {
+   background: linear-gradient(90deg, rgba(20, 52, 42, .88) 0%, rgba(20, 52, 42, .62) 55%, rgba(20, 52, 42, .25) 100%), url("../media/hero-planifica.webp");
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+
+}
+
+.hero__background--muevete {
+   background: linear-gradient(90deg, rgba(20, 52, 42, .88) 0%, rgba(20, 52, 42, .62) 55%, rgba(20, 52, 42, .25) 100%), url("../media/hero-muevete.webp");
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+
+   & h1 {
+      max-width: 440px;
+   }
+
+   & p {
+      max-width: 380px;
+   }
+
+}
+
+.hero__background--explora {
+   background: linear-gradient(90deg, rgba(20, 52, 42, .88) 0%, rgba(20, 52, 42, .62) 55%, rgba(20, 52, 42, .25) 100%), url("../media/hero-explora.webp");
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+
+}
+
+.hero__background--descubre {
+   background: linear-gradient(90deg, rgba(20, 52, 42, .88) 0%, rgba(20, 52, 42, .62) 55%, rgba(20, 52, 42, .25) 100%), url("../media/hero-descubre.webp");
+   background-position: center bottom;
+   background-repeat: no-repeat;
+   background-size: cover;
+
 }
 
 .hero__block {
@@ -404,47 +446,7 @@ ol {
 
 }
 
-/* Banner per sections */
 
-.hero__background--planifica {
-   background: linear-gradient(90deg, rgba(20, 52, 42, .88) 0%, rgba(20, 52, 42, .62) 55%, rgba(20, 52, 42, .25) 100%), url("../media/hero-planifica.jpg");
-   background-position: center;
-   background-repeat: no-repeat;
-   background-size: cover;
-
-}
-
-.hero__background--muevete {
-   background: linear-gradient(90deg, rgba(20, 52, 42, .88) 0%, rgba(20, 52, 42, .62) 55%, rgba(20, 52, 42, .25) 100%), url("../media/hero-muevete.jpg");
-   background-position: center;
-   background-repeat: no-repeat;
-   background-size: cover;
-
-   & h1 {
-      max-width: 440px;
-   }
-
-   & p {
-      max-width: 380px;
-   }
-
-}
-
-.hero__background--explora {
-   background: linear-gradient(90deg, rgba(20, 52, 42, .88) 0%, rgba(20, 52, 42, .62) 55%, rgba(20, 52, 42, .25) 100%), url("../media/hero-explora.jpg");
-   background-position: center;
-   background-repeat: no-repeat;
-   background-size: cover;
-
-}
-
-.hero__background--descubre {
-   background: linear-gradient(90deg, rgba(20, 52, 42, .88) 0%, rgba(20, 52, 42, .62) 55%, rgba(20, 52, 42, .25) 100%), url("../media/hero-descubre.jpg");
-   background-position: center bottom;
-   background-repeat: no-repeat;
-   background-size: cover;
-
-}
 
 /* =========== Hero banner Search bar =========== */
 

@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,6 +9,7 @@
     <link rel="icon" href="media/tico-guide-logo.svg" type="image/svg+xml">
     <title>Tico Guide</title>
 </head>
+
 <body>
 
     <!---------------- Header ------------------>
@@ -37,7 +39,7 @@
         <!------------ Hero Banner --------------->
 
         <section class="hero">
-            <div class="hero__background hero__background--page hero__background--explora">
+            <div class="hero__background hero__background--explora">
                 <div class="hero__block block">
                     <p class="eyebrow">Explora Costa Rica como local</p>
                     <h1>Encuentra tu lugar en el mapa</h1>
@@ -84,7 +86,6 @@
                     </button>
                 </div>
 
-
                 <div class="regions__content">
                     <div class="regions__content-header">
                         <div>
@@ -96,7 +97,8 @@
                     <div class="regions__content-place">
 
                         <div class="regions__content-map">
-                            <img class="regions__content-img" src="media/mapa-costa-rica-liso.svg" alt="">
+                            <img class="regions__content-img" src="media/mapa-costa-rica-liso.svg"
+                                alt="Mapa de Costa Rica con las seis regiones turísticas">
                             <button class="regions__content-mark regions__content-mark--active" type="button">1</button>
                             <button class="regions__content-mark" type="button">2</button>
                             <button class="regions__content-mark" type="button">3</button>
@@ -105,8 +107,13 @@
                             <button class="regions__content-mark" type="button">6</button>
                         </div>
                         <div class="regions__cards">
-                            <img src="media/hero-descubre.jpg"
+                            <picture>
+                                <source srcset="media/hero-descubre.avif" type="image/avif">
+                                <source srcset="media/hero-descubre.webp" type="image/webp">
+                                <img src="media/hero-descubre.jpg"
                                 alt="San José de noche, con las luces de la ciudad y las montañas al fondo">
+                            </picture>
+    
                             <div class="regions__cards-body">
                                 <p class="font--p">El corazón urbano del país combina patrimonio, mercados, cafetales y
                                     volcanes a poca
@@ -157,7 +164,8 @@
                         <picture>
                             <source srcset="media/monteverde.avif" type="image/avif">
                             <source srcset="media/monteverde.webp" type="image/webp">
-                            <img class="img-radius" src="media/monteverde.jpg" alt="">
+                            <img class="img-radius" src="media/monteverde.jpg"
+                                alt="Bosque nuboso de Monteverde cubierto de neblina">
                         </picture>
                         <div class="destinations__content">
                             <span class="tag tag--mint">Puntarenas</span>
@@ -171,7 +179,8 @@
                         <picture>
                             <source srcset="media/puerto-viejo.avif" type="image/avif">
                             <source srcset="media/puerto-viejo.webp" type="image/webp">
-                            <img class="img-radius" src="media/puerto-viejo.jpg" alt="">
+                            <img class="img-radius" src="media/puerto-viejo.jpg"
+                                alt="Playa del Caribe con palmeras inclinadas sobre el mar">
                         </picture>
                         <div class="destinations__content">
                             <span class="tag tag--pink">Limón</span>
@@ -185,7 +194,8 @@
                         <picture>
                             <source srcset="media/la-fortuna-arenal.avif" type="image/avif">
                             <source srcset="media/la-fortuna-arenal.webp" type="image/webp">
-                            <img class="img-radius" src="media/la-fortuna-arenal.jpg" alt="">
+                            <img class="img-radius" src="media/la-fortuna-arenal.jpg"
+                                alt="Volcán Arenal entre la vegetación de La Fortuna">
                         </picture>
                         <div class="destinations__content">
                             <span class="tag tag--yellow">Alajuela</span>
@@ -201,7 +211,8 @@
                         <picture>
                             <source srcset="media/beachview.avif" type="image/avif">
                             <source srcset="media/beachview.webp" type="image/webp">
-                            <img class="img-radius" src="media/beachview.jpg" alt="">
+                            <img class="img-radius" src="media/beachview.jpg"
+                                alt="Costa de Manuel Antonio al atardecer vista desde un mirador">
                         </picture>
                         <div class="destinations__content">
                             <span class="tag tag--mint">Puntarenas</span>
@@ -213,9 +224,10 @@
                     </li>
                     <li class="destinations__card">
                         <picture>
-                            <source srcset="media/tortuguero-caribe.avif" type="image/avif">
-                            <source srcset="media/tortuguero-caribe.webp" type="image/webp">
-                            <img class="img-radius" src="media/tortuguero-caribe.jpg" alt="">
+                            <source srcset="media/tortuguero.avif" type="image/avif">
+                            <source srcset="media/tortuguero.webp" type="image/webp">
+                            <img class="img-radius" src="media/tortuguero.jpg"
+                                alt="Lancha con turistas recorriendo un canal entre la selva de Tortuguero">
                         </picture>
                         <div class="destinations__content">
                             <span class="tag tag--pink">Limón</span>
@@ -228,9 +240,10 @@
 
                     <li class="destinations__card">
                         <picture>
-                            <source srcset="media/volcano.avif" type="image/avif">
-                            <source srcset="media/volcano.webp" type="image/webp">
-                            <img class="img-radius" src="media/volcano.jpg" alt="">
+                            <source srcset="media/rincon-vieja.avif" type="image/avif">
+                            <source srcset="media/rincon-vieja.webp" type="image/webp">
+                            <img class="img-radius" src="media/rincon-vieja.jpg"
+                                alt="Cráter activo del volcán Rincón de la Vieja con su laguna y vapor">
                         </picture>
                         <div class="destinations__content">
                             <span class="tag tag--yellow">Guanacaste</span>
@@ -286,4 +299,5 @@
     </footer>
 
 </body>
+
 </html>
