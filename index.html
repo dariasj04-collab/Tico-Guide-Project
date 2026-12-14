@@ -157,21 +157,25 @@
         <section class="route section">
             <div class="route__block">
                 <div class="route__carousel">
-                    <picture>
-                        <source srcset="media/teleferico.avif" type="image/avif">
-                        <source srcset="media/teleferico.webp" type="image/webp">
-                        <img class="route__img" src="media/teleferico.jpg" alt="">
-                    </picture>
-                    <picture>
-                        <source srcset="media/tourist.avif" type="image/avif">
-                        <source srcset="media/tourist.webp" type="image/webp">
-                        <img class="route__img" src="media/tourist.jpg" alt="">
-                    </picture>
-                    <picture>
-                        <source srcset="media/avioneta.avif" type="image/avif">
-                        <source srcset="media/avioneta.webp" type="image/webp">
-                        <img class="route__img" src="media/avioneta.jpg" alt="">
-                    </picture>
+                    <div class="shape shape--large">
+                        <div class="shape__block"></div>
+                        <picture class="route__slide route__slide--active">
+                            <source srcset="media/teleferico.avif" type="image/avif">
+                            <source srcset="media/teleferico.webp" type="image/webp">
+                            <img class="route__img shape__img" src="media/teleferico.jpg" alt="">
+                        </picture>
+                        <picture class="route__slide">
+                            <source srcset="media/tourist.avif" type="image/avif">
+                            <source srcset="media/tourist.webp" type="image/webp">
+                            <img class="route__img shape__img" src="media/tourist.jpg" alt="">
+                        </picture>
+                        <picture class="route__slide">
+                            <source srcset="media/avioneta.avif" type="image/avif">
+                            <source srcset="media/avioneta.webp" type="image/webp">
+                            <img class="route__img shape__img" src="media/avioneta.jpg" alt="">
+                        </picture>
+                        <div class="shape__circle"></div>
+                    </div>
                     <div class="route__controls">
                         <button class="route__arrow" type="button">
                             <i class="ri-arrow-left-long-line" aria-hidden="true"></i>
@@ -182,12 +186,12 @@
                         </button>
                     </div>
                 </div>
-
+        
                 <div class="route__content">
                     <span class="eyebrow">Diseñá tu ruta</span>
                     <h2>Un país pequeño con mucho por recorrer</h2>
                     <p>Combina playa, montaña, ciudad y bosque según tu tiempo y tu forma de viajar.</p>
-
+        
                     <ol class="route__steps">
                         <li class="route__step route__step--active">
                             <span class="route__number">01</span>
@@ -211,14 +215,14 @@
                             </div>
                         </li>
                     </ol>
-
+        
                     <a href="planifica.html" class="btn btn--light">
                         Crear itinerario <i class="ri-arrow-right-long-line" aria-hidden="true"></i>
                     </a>
                 </div>
-
+        
             </div>
-
+        
         </section>
     </main>
     <!--------------  Footer ---------------->

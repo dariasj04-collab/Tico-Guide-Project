@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,6 +9,7 @@
     <link rel="icon" href="media/tico-guide-logo.svg" type="image/svg+xml">
     <title>Tico Guide</title>
 </head>
+
 <body>
     <!---------------- Header ------------------>
     <header class="header">
@@ -43,7 +45,224 @@
                 </div>
             </div>
         </section>
+
+        <!------------ Descubre blocks Section --------------->
+
+        <section class="descubre">
+            <div class="descubre__block block">
+                <div class="descubre__card descubre__card--story">
+                    <div class="descubre__media">
+                        <div class="shape shape--small">
+                            <div class="shape__block"></div>
+                            <picture>
+                                <source srcset="media/teatro-nacional.avif" type="image/avif">
+                                <source srcset="media/teatro-nacional.webp" type="image/webp">
+                                <img class="shape__img" src="media/teatro-nacional.jpg"
+                                    alt="Teatro Nacional de Costa Rica iluminado al anochecer">
+                            </picture>
+                            <div class="shape__circle"></div>
+                        </div>
+                    </div>
+                    <div class="descubre__content">
+                        <span class="tag tag--pink">Cultura local</span>
+                        <h2>Más que “pura vida”</h2>
+                        <p>Costumbres, expresiones y pequeñas claves para comprender la vida cotidiana costarricense.
+                        </p>
+                        <a href="#">Leer historia <i class="ri-arrow-right-long-line" aria-hidden="true"></i></a>
+
+                        <div class="gallery">
+                            <div class="gallery__header">
+                                <span class="eyebrow">Galería</span>
+                                <p>Tocá una foto para verla en grande</p>
+                            </div>
+                            <div class="gallery__images">
+                                <div class="gallery__item">
+                                    <picture>
+                                        <source srcset="media/rioceleste.avif" type="image/avif">
+                                        <source srcset="media/rioceleste.webp" type="image/webp">
+                                        <img src="media/rioceleste.jpg" alt="...">
+                                    </picture>
+                                    <button class="gallery__expand" type="button">
+                                        <i class="ri-expand-diagonal-s-line" aria-hidden="true"></i>
+                                    </button>
+                                </div>
+                                <div class="gallery__item">
+                                    <picture>
+                                        <source srcset="media/nauyaca.avif" type="image/avif">
+                                        <source srcset="media/nauyaca.webp" type="image/webp">
+                                        <img src="media/nauyaca.jpg" alt="...">
+                                    </picture>
+                                    <button class="gallery__expand" type="button">
+                                        <i class="ri-expand-diagonal-s-line" aria-hidden="true"></i>
+                                    </button>
+                                </div>
+                                <div class="gallery__item">
+                                    <picture>
+                                        <source srcset="media/palmeras-caribe.avif" type="image/avif">
+                                        <source srcset="media/palmeras-caribe.webp" type="image/webp">
+                                        <img src="media/palmeras-caribe.jpg" alt="...">
+                                    </picture>
+                                    <button class="gallery__expand" type="button">
+                                        <i class="ri-expand-diagonal-s-line" aria-hidden="true"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="descubre__column">
+
+                    <div class="descubre__card descubre__card--yellow">
+
+                        <picture>
+                            <source srcset="media/gallo-pinto.avif" type="image/avif">
+                            <source srcset="media/gallo-pinto.webp" type="image/webp">
+                            <img src="media/gallo-pinto.jpg" alt="Teatro Nacional de Costa Rica iluminado al anochecer">
+                        </picture>
+
+
+                        <div class="descubre__content">
+                            <span class="tag tag--dark">Gastronomía</span>
+                            <h3 class="heading--h4">Sabores que cuentan historias</h3>
+                            <a href="#">Explorar <i class="ri-arrow-right-long-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="descubre__card descubre__card--mint">
+                        <picture>
+                            <source srcset="media/tucan.avif" type="image/avif">
+                            <source srcset="media/tucan.webp" type="image/webp">
+                            <img src="media/tucan.jpg" alt="Teatro Nacional de Costa Rica iluminado al anochecer">
+                        </picture>
+                        <div class="descubre__content">
+                            <span class="tag tag--dark">Naturaleza</span>
+                            <h3 class="heading--h4">Una biodiversidad extraordinaria</h3>
+                            <a href="#">Explorar <i class="ri-arrow-right-long-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!------------ National Parks Section --------------->
+
+        <section class="parks">
+            <div class="parks__block block">
+                <div class="parks__header">
+                    <span class="eyebrow">Patrimonio natural</span>
+                    <h2>Parques nacionales imprescindibles</h2>
+                    <p>Información esencial para visitar áreas protegidas de forma responsable.</p>
+                </div>
+                <ul class="parks__grid">
+                    <li class="parks__card">
+                        <span class="parks__icon">
+                            <img src="media/icono-volcan.svg" alt="">
+                        </span>
+                        <div class="parks__content">
+                            <h3 class="heading--h4">Volcán Poás</h3>
+                            <p>Alajuela · Volcán y senderos</p>
+                        </div>
+                        <a class="parks__link" href="explora.html">
+                            <i class="ri-arrow-right-long-line" aria-hidden="true"></i>
+                        </a>
+                    </li>
+
+                    <li class="parks__card">
+                        <span class="parks__icon">
+                            <img src="media/icono-bosque.svg" alt="">
+                        </span>
+                        <div class="parks__content">
+                            <h3 class="heading--h4">Corcovado</h3>
+                            <p>Península de Osa · Bosque lluvioso</p>
+                        </div>
+                        <a class="parks__link" href="explora.html">
+                            <i class="ri-arrow-right-long-line" aria-hidden="true"></i>
+                        </a>
+                    </li>
+
+                    <li class="parks__card">
+                        <span class="parks__icon">
+                            <img src="media/icono-costa.svg" alt="">
+                        </span>
+                        <div class="parks__content">
+                            <h3 class="heading--h4">Cahuita</h3>
+                            <p>Limón · Costa y arrecife</p>
+                        </div>
+                        <a class="parks__link" href="explora.html">
+                            <i class="ri-arrow-right-long-line" aria-hidden="true"></i>
+                        </a>
+                    </li>
+
+                    <li class="parks__card">
+                        <span class="parks__icon">
+                            <img src="media/icono-volcan.svg" alt="">
+                        </span>
+                        <div class="parks__content">
+                            <h3 class="heading--h4">Irazú</h3>
+                            <p>Cartago · Paisaje volcánico</p>
+                        </div>
+                        <a class="parks__link" href="explora.html">
+                            <i class="ri-arrow-right-long-line" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-------------- Advices Section ------------->
+        <section class="advices">
+            <div class="advices__block block">
+                <div class="advices__header">
+                    <span class="eyebrow">Viaja con el pura vida</span>
+                    <h2>Tu visita también deja huella</h2>
+                </div>
+
+                <ul class="advices__grid">
+                    <li class="advices__card">
+                        <div class="advices__content">
+                            <span class="advices__icon advices__icon--yellow">
+                                <i class="ri-store-2-line" aria-hidden="true"></i>
+                            </span>
+                            <h3 class="heading--h4">Apoyá negocios locales</h3>
+                            <p>Elegí sodas, guías y comercios de las comunidades que visitás.</p>
+                            <a class="advices__link link-arrow" href="#">Ver más <i class="ri-arrow-right-long-line" aria-hidden="true"></i></a>
+                        </div>
+                    </li>
+
+                    <li class="advices__card">
+                        <div class="advices__content">
+                            <span class="advices__icon advices__icon--pink">
+                                <i class="ri-leaf-line" aria-hidden="true"></i>
+                            </span>
+                            <h3 class="heading--h4">Respetá la vida silvestre</h3>
+                            <p>Observá la fauna a distancia y nunca la alimentés ni la toqués.</p>
+                            <a class="advices__link link-arrow" href="#">Ver más <i class="ri-arrow-right-long-line" aria-hidden="true"></i></a>
+                        </div>
+                    </li>
+                    <li class="advices__card">
+                        <div class="advices__content">
+                            <span class="advices__icon advices__icon--mint">
+                                <i class="ri-delete-bin-line" aria-hidden="true"></i>
+                            </span>
+                            <h3 class="heading--h4">Reducí tus residuos</h3>
+                            <p>Llevá artículos reutilizables y dejá cada lugar como lo encontraste.</p>
+                            <a class="advices__link link-arrow" href="#">Ver más <i class="ri-arrow-right-long-line" aria-hidden="true"></i></a>
+                        </div>
+                    </li>
+                    
+                </ul>
+            </div>
+        </section>
     </main>
+
+
+
+
+
+
+
+
     <!--------------  Footer ---------------->
 
     <footer class="footer">
