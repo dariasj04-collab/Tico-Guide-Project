@@ -427,13 +427,16 @@ button {
 .header__nav-menu {
    display: inline-block;
    padding-bottom: var(--size-xs);
-   background: url(../media/trazo-coral.svg) left bottom / 0% .6875rem no-repeat;
+   background: url(../media/trazo-coral.svg);
+   background-position: left bottom;
+   background-size: 0% .6875rem;
+   background-repeat: no-repeat;
    transition: background-size .7s cubic-bezier(.65, 0, .35, 1);
 }
 
 
 .header__nav-menu:hover,
-.header__nav-menu:focus-visible {
+.header__nav-menu:focus {
    background-size: 100% .6875rem;
 }
 
@@ -589,20 +592,20 @@ button {
       background-image: url(../media/flecha-select.svg);
       background-repeat: no-repeat;
       background-position: right var(--size-sm) center;
-      background-size: 1rem;
-   }
-
-   & select:focus-visible {
-      outline: .125rem solid transparent;
-      outline-offset: .125rem;
-   }
+      background-size: 1rem; 
+      
+      &:focus {
+      outline: none;
+      background-color: var(--color-surface);
+      }
+   }  
 }
 
 
 /* =========== Destinations Section =========== */
 
 .destinations {
-   padding-block: var(--size-xl);
+   padding-block: var(--size-xl) var(--size-sm);
 }
 
 .destinations__block {
@@ -1092,8 +1095,9 @@ button {
    height: 3.75rem;
    background-color: var(--color-green);
    color: var(--color-light);
-   display: grid;
-   place-items: center;
+   display: flex;
+   align-items: center;
+   justify-content:center ;
    border-radius: 100%;
    font-size: 1.875rem;
 }
