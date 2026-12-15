@@ -87,39 +87,39 @@
         <!------------ Regions Section --------------->
 
         <!-- PEC 5: Regions interactive map. Changing the region content on click will be done with JavaScript; regions 02 to 06 are still missing -->
-        <section class="regions">
+        <section id="region" class="regions">
             <div class="regions__block block">
                 <div class="regions__selectors">
                     <h2>Regiones</h2>
                     <button class="regions__selector regions__selector--active" type="button">
                         <span>01</span>
                         <span class="regions__selector-name">Valle Central</span>
-                        <i class="ri-arrow-right-long-line" aria-hidden="true"></i>
+                        <i class="ri-arrow-right-long-line"></i>
                     </button>
                     <button class="regions__selector" type="button">
                         <span>02</span>
                         <span class="regions__selector-name">Pacífico Norte</span>
-                        <i class="ri-arrow-right-long-line" aria-hidden="true"></i>
+                        <i class="ri-arrow-right-long-line"></i>
                     </button>
                     <button class="regions__selector" type="button">
                         <span>03</span>
                         <span class="regions__selector-name">Pacífico Central</span>
-                        <i class="ri-arrow-right-long-line" aria-hidden="true"></i>
+                        <i class="ri-arrow-right-long-line"></i>
                     </button>
                     <button class="regions__selector" type="button">
                         <span>04</span>
                         <span class="regions__selector-name">Pacífico Sur</span>
-                        <i class="ri-arrow-right-long-line" aria-hidden="true"></i>
+                        <i class="ri-arrow-right-long-line"></i>
                     </button>
                     <button class="regions__selector" type="button">
                         <span>05</span>
                         <span class="regions__selector-name">Caribe</span>
-                        <i class="ri-arrow-right-long-line" aria-hidden="true"></i>
+                        <i class="ri-arrow-right-long-line"></i>
                     </button>
                     <button class="regions__selector" type="button">
                         <span>06</span>
                         <span class="regions__selector-name">Zona Norte</span>
-                        <i class="ri-arrow-right-long-line" aria-hidden="true"></i>
+                        <i class="ri-arrow-right-long-line"></i>
                     </button>
                 </div>
 
@@ -164,8 +164,8 @@
                                     <p class="eyebrow">Lo que la distingue</p>
                                     <p>Cultura, café y arquitectura histórica</p>
                                 </div>
-                                <a href="#" class="link-arrow">Explorar la región <i class="ri-arrow-right-long-line"
-                                        aria-hidden="true"></i></a>
+                                <a href="#destination" class="link-arrow">Explorar la región <i class="ri-arrow-right-long-line"
+                                        ></i></a>
                             </div>
                         </div>
                     </div>
@@ -191,7 +191,7 @@
         <!------------ Destinations Section --------------->
 
 
-        <section class="destinations section">
+        <section id="destination" class="destinations section">
             <div class="destinations__block block">
                 <div class="destinations__header">
                     <h2>Destinos recomendados</h2>
@@ -208,7 +208,7 @@
                             <span class="tag tag--mint">Puntarenas</span>
                             <h3>Monteverde</h3>
                             <p>Bosque nuboso · 2–3 días</p>
-                            <a class="link-arrow" href="explora.html">Ver guía del destino <i
+                            <a class="link-arrow" href="muevete.html#route">Ver guía del destino <i
                                     class="ri-arrow-right-long-line"></i></a>
                         </div>
                     </li>
@@ -223,7 +223,7 @@
                             <span class="tag tag--pink">Limón</span>
                             <h3>Puerto Viejo</h3>
                             <p>Caribe y cultura · 3–4 días</p>
-                            <a class="link-arrow" href="explora.html">Ver guía del destino <i
+                            <a class="link-arrow" href="muevete.html#route">Ver guía del destino <i
                                     class="ri-arrow-right-long-line"></i></a>
                         </div>
                     </li>
@@ -238,7 +238,7 @@
                             <span class="tag tag--yellow">Alajuela</span>
                             <h3>La Fortuna</h3>
                             <p>Volcán y termales · 2–3 días</p>
-                            <a class="link-arrow" href="explora.html">Ver guía del destino <i
+                            <a class="link-arrow" href="muevete.html#route">Ver guía del destino <i
                                     class="ri-arrow-right-long-line"></i></a>
                         </div>
                     </li>
@@ -255,7 +255,7 @@
                             <span class="tag tag--mint">Puntarenas</span>
                             <h3>Manuel Antonio</h3>
                             <p>Parque y playa · 2 días</p>
-                            <a class="link-arrow" href="explora.html">Ver guía del destino <i
+                            <a class="link-arrow" href="muevete.html#route">Ver guía del destino <i
                                     class="ri-arrow-right-long-line"></i></a>
                         </div>
                     </li>
@@ -270,7 +270,7 @@
                             <span class="tag tag--pink">Limón</span>
                             <h3>Tortuguero</h3>
                             <p>Canales y fauna · 2–3 días</p>
-                            <a class="link-arrow" href="explora.html">Ver guía del destino <i
+                            <a class="link-arrow" href="muevete.html#route">Ver guía del destino <i
                                     class="ri-arrow-right-long-line"></i></a>
                         </div>
                     </li>
@@ -286,7 +286,7 @@
                             <span class="tag tag--yellow">Guanacaste</span>
                             <h3>Rincón de la Vieja</h3>
                             <p>Volcán y aventura · 2 días</p>
-                            <a class="link-arrow" href="explora.html">Ver guía del destino <i
+                            <a class="link-arrow" href="muevete.html#route">Ver guía del destino <i
                                     class="ri-arrow-right-long-line"></i></a>
                         </div>
                     </li>
@@ -308,27 +308,17 @@
                 <div class="footer__column">
                     <h3 class="eyebrow">Explora</h3>
                     <ul class="footer__column-links">
-                        <li><a href="explora.html">Destinos</a></li>
-                        <li><a href="descubre.html">Parques nacionales</a></li>
-                        <li><a href="descubre.html">Gastronomía</a></li>
+                        <li><a href="explora.html#destination">Destinos</a></li>
+                        <li><a href="descubre.html#park">Parques nacionales</a></li>
+                        <li><a href="descubre.html#culture">Gastronomía</a></li>
                     </ul>
                 </div>
                 <div class="footer__column">
                     <h3 class="eyebrow">Planifica</h3>
                     <ul class="footer__column-links">
-                        <li><a href="planifica.html">Crea tu itinerario</a></li>
-                        <li><a href="muevete.html">Cómo moverse</a></li>
-                        <li><a href="muevete.html">Consejos útiles</a></li>
-                    </ul>
-
-                </div>
-
-                <div class="footer__column">
-                    <h3 class="eyebrow">Información</h3>
-                    <ul class="footer__column-links">
-                        <li><a href="#">Sobre el proyecto</a></li>
-                        <li><a href="#">Contacto</a></li>
-                        <li><a href="#">Accesibilidad</a></li>
+                        <li><a href="planifica.html#itinerary">Crea tu itinerario</a></li>
+                        <li><a href="muevete.html#transport">Cómo moverse</a></li>
+                        <li><a href="muevete.html#advice">Consejos útiles</a></li>
                     </ul>
                 </div>
             </div>
