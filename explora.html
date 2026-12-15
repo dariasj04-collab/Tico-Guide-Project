@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
     <link rel="stylesheet" href="css/index.css">
+    <script defer src="js/index.js"></script>
     <link rel="icon" href="media/tico-guide-logo.svg" type="image/svg+xml">
     <title>Tico Guide</title>
 </head>
@@ -23,21 +24,33 @@
                     <span class="eyebrow">Pura vida</span>
                 </span>
             </a>
-            <div>
+            <nav>
                 <ul class="header__nav">
-                    <li><a class="header__nav-menu" href="index.html" aria-current="page">Inicio</a></li>
+                    <li><a class="header__nav-menu" href="index.html">Inicio</a></li>
                     <li><a class="header__nav-menu header__nav-menu--active" href="explora.html">Explora</a></li>
                     <li><a class="header__nav-menu" href="planifica.html">Planifica</a></li>
                     <li><a class="header__nav-menu" href="muevete.html">Muévete</a></li>
                     <li><a class="header__nav-menu" href="descubre.html">Descubre</a></li>
                 </ul>
-            </div>
+                <button class="header__burger" type="button" id="trigger-menu"><i class="ri-menu-line"></i></button>
+                <div class="popup-menu" id="popup-menu">
+                    <button class="popup-menu__close" type="button" id="close-menu"><i
+                            class="ri-close-line"></i></button>
+                    <ul class="popup-menu__nav anim-appear">
+                        <li><a class="header__nav-menu heading--h2" href="index.html">Inicio</a></li>
+                        <li><a class="header__nav-menu heading--h2 header__nav-menu--active" href="explora.html">Explora</a></li>
+                        <li><a class="header__nav-menu heading--h2" href="planifica.html">Planifica</a></li>
+                        <li><a class="header__nav-menu heading--h2" href="muevete.html">Muévete</a></li>
+                        <li><a class="header__nav-menu heading--h2" href="descubre.html">Descubre</a></li>
+                    </ul>
+                </div>
+
+            </nav>
         </div>
     </header>
+
+   <!------------ Hero Banner ---------------> 
     <main>
-
-        <!------------ Hero Banner --------------->
-
         <section class="hero">
             <div class="hero__background hero__background--explora">
                 <div class="hero__block block">
@@ -209,9 +222,9 @@
                 <ul class="destinations__grid">
                     <li class="destinations__card">
                         <picture>
-                            <source srcset="media/beachview.avif" type="image/avif">
-                            <source srcset="media/beachview.webp" type="image/webp">
-                            <img class="img-radius" src="media/beachview.jpg"
+                            <source srcset="media/mirador-manuel-antonio.avif" type="image/avif">
+                            <source srcset="media/mirador-manuel-antonio.webp" type="image/webp">
+                            <img class="img-radius" src="media/mirador-manuel-antonio.jpg"
                                 alt="Costa de Manuel Antonio al atardecer vista desde un mirador">
                         </picture>
                         <div class="destinations__content">

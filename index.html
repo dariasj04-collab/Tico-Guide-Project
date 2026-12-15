@@ -1,13 +1,16 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
     <link rel="stylesheet" href="css/index.css">
+    <script defer src="js/index.js"></script>
     <link rel="icon" href="media/tico-guide-logo.svg" type="image/svg+xml">
     <title>Tico Guide</title>
 </head>
+
 <body>
 
 
@@ -22,22 +25,34 @@
                     <span class="eyebrow">Pura vida</span>
                 </span>
             </a>
-            <div>
+            <nav>
                 <ul class="header__nav">
-                    <li><a class="header__nav-menu header__nav-menu--active" href="index.html"
-                            aria-current="page">Inicio</a></li>
+                    <li><a class="header__nav-menu header__nav-menu--active" href="index.html">Inicio</a></li>
                     <li><a class="header__nav-menu" href="explora.html">Explora</a></li>
                     <li><a class="header__nav-menu" href="planifica.html">Planifica</a></li>
                     <li><a class="header__nav-menu" href="muevete.html">Muévete</a></li>
                     <li><a class="header__nav-menu" href="descubre.html">Descubre</a></li>
                 </ul>
-            </div>
+                <button class="header__burger" type="button" id="trigger-menu"><i class="ri-menu-line"></i></button>
+                <div class="popup-menu" id="popup-menu">
+                    <button class="popup-menu__close" type="button" id="close-menu"><i
+                            class="ri-close-line"></i></button>
+                    <ul class="popup-menu__nav anim-appear">
+                        <li><a class="header__nav-menu heading--h2 header__nav-menu--active" href="index.html">Inicio</a></li>
+                        <li><a class="header__nav-menu heading--h2" href="explora.html">Explora</a></li>
+                        <li><a class="header__nav-menu heading--h2" href="planifica.html">Planifica</a></li>
+                        <li><a class="header__nav-menu heading--h2" href="muevete.html">Muévete</a></li>
+                        <li><a class="header__nav-menu heading--h2" href="descubre.html">Descubre</a></li>
+                    </ul>
+                </div>
+
+            </nav>
         </div>
     </header>
+
+ <!------------ Hero Banner --------------->
+
     <main>
-
-        <!------------ Hero Banner --------------->
-
         <section class="hero">
             <div class="hero__background">
                 <div class="hero__block block">
@@ -76,7 +91,7 @@
                             <option value="Caribe">Caribe</option>
                         </select>
                     </div>
-                    
+
                     <div class="form__field">
                         <label class="eyebrow" for="duracion">Duración</label>
                         <select name="duracion" id="duracion">
@@ -105,7 +120,8 @@
                         <picture>
                             <source srcset="media/monteverde.avif" type="image/avif">
                             <source srcset="media/monteverde.webp" type="image/webp">
-                            <img class="img-radius" src="media/monteverde.jpg" alt="Bosque nuboso de Monteverde cubierto de neblina">
+                            <img class="img-radius" src="media/monteverde.jpg"
+                                alt="Bosque nuboso de Monteverde cubierto de neblina">
                         </picture>
                         <div class="destinations__content">
                             <span class="tag tag--mint">Puntarenas</span>
@@ -120,7 +136,8 @@
                         <picture>
                             <source srcset="media/puerto-viejo.avif" type="image/avif">
                             <source srcset="media/puerto-viejo.webp" type="image/webp">
-                            <img class="img-radius" src="media/puerto-viejo.jpg" alt="Playa del Caribe con palmeras inclinadas sobre el mar">
+                            <img class="img-radius" src="media/puerto-viejo.jpg"
+                                alt="Playa del Caribe con palmeras inclinadas sobre el mar">
                         </picture>
                         <div class="destinations__content">
                             <span class="tag tag--pink">Limón</span>
@@ -135,7 +152,8 @@
                         <picture>
                             <source srcset="media/la-fortuna-arenal.avif" type="image/avif">
                             <source srcset="media/la-fortuna-arenal.webp" type="image/webp">
-                            <img class="img-radius" src="media/la-fortuna-arenal.jpg" alt="Volcán Arenal entre la vegetación de La Fortuna">
+                            <img class="img-radius" src="media/la-fortuna-arenal.jpg"
+                                alt="Volcán Arenal entre la vegetación de La Fortuna">
                         </picture>
                         <div class="destinations__content">
                             <span class="tag tag--yellow">Alajuela</span>
@@ -162,17 +180,20 @@
                         <picture class="route__slide route__slide--active">
                             <source srcset="media/teleferico.avif" type="image/avif">
                             <source srcset="media/teleferico.webp" type="image/webp">
-                            <img class="route__img shape__img" src="media/teleferico.jpg" alt="Padre e hijo saludando al teleférico en el bosque">
+                            <img class="route__img shape__img" src="media/teleferico.jpg"
+                                alt="Padre e hijo saludando al teleférico en el bosque">
                         </picture>
                         <picture class="route__slide">
-                            <source srcset="media/tourist.avif" type="image/avif">
-                            <source srcset="media/tourist.webp" type="image/webp">
-                            <img class="route__img shape__img" src="media/tourist.jpg" alt="Viajera frente a la catarata de La Fortuna">
+                            <source srcset="media/catarata-la-fortuna.avif" type="image/avif">
+                            <source srcset="media/catarata-la-fortuna.webp" type="image/webp">
+                            <img class="route__img shape__img" src="media/catarata-la-fortuna.jpg"
+                                alt="Viajera frente a la catarata de La Fortuna">
                         </picture>
                         <picture class="route__slide">
                             <source srcset="media/avioneta.avif" type="image/avif">
                             <source srcset="media/avioneta.webp" type="image/webp">
-                            <img class="route__img shape__img" src="media/avioneta.jpg" alt="Avioneta de vuelos internos en una pista entre montañas">
+                            <img class="route__img shape__img" src="media/avioneta.jpg"
+                                alt="Avioneta de vuelos internos en una pista entre montañas">
                         </picture>
                         <div class="shape__circle"></div>
                     </div>
@@ -186,12 +207,12 @@
                         </button>
                     </div>
                 </div>
-        
+
                 <div class="route__content">
                     <span class="eyebrow">Diseñá tu ruta</span>
                     <h2>Un país pequeño con mucho por recorrer</h2>
                     <p>Combina playa, montaña, ciudad y bosque según tu tiempo y tu forma de viajar.</p>
-        
+
                     <ol class="route__steps">
                         <li class="route__step route__step--active">
                             <span class="route__number">01</span>
@@ -215,14 +236,14 @@
                             </div>
                         </li>
                     </ol>
-        
+
                     <a href="planifica.html" class="btn btn--light">
                         Crear itinerario <i class="ri-arrow-right-long-line" aria-hidden="true"></i>
                     </a>
                 </div>
-        
+
             </div>
-        
+
         </section>
     </main>
     <!--------------  Footer ---------------->

@@ -6,13 +6,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
     <link rel="stylesheet" href="css/index.css">
+    <script defer src="js/index.js"></script>
     <link rel="icon" href="media/tico-guide-logo.svg" type="image/svg+xml">
     <title>Tico Guide</title>
 </head>
 
 <body>
     <!---------------- Header ------------------>
-    <header class="header">
+   <header class="header">
         <div class="header__block block">
             <a href="index.html" class="header__brand">
                 <img src="media/tico-guide-logo.svg" class="header__logo" alt="">
@@ -21,21 +22,34 @@
                     <span class="eyebrow">Pura vida</span>
                 </span>
             </a>
-            <div>
+            <nav>
                 <ul class="header__nav">
-                    <li><a class="header__nav-menu" href="index.html" aria-current="page">Inicio</a></li>
+                    <li><a class="header__nav-menu" href="index.html">Inicio</a></li>
                     <li><a class="header__nav-menu" href="explora.html">Explora</a></li>
                     <li><a class="header__nav-menu" href="planifica.html">Planifica</a></li>
                     <li><a class="header__nav-menu" href="muevete.html">Muévete</a></li>
                     <li><a class="header__nav-menu header__nav-menu--active" href="descubre.html">Descubre</a></li>
                 </ul>
-            </div>
+                <button class="header__burger" type="button" id="trigger-menu"><i class="ri-menu-line"></i></button>
+                <div class="popup-menu" id="popup-menu">
+                    <button class="popup-menu__close" type="button" id="close-menu"><i
+                            class="ri-close-line"></i></button>
+                    <ul class="popup-menu__nav anim-appear">
+                        <li><a class="header__nav-menu heading--h2" href="index.html">Inicio</a></li>
+                        <li><a class="header__nav-menu heading--h2" href="explora.html">Explora</a></li>
+                        <li><a class="header__nav-menu heading--h2" href="planifica.html">Planifica</a></li>
+                        <li><a class="header__nav-menu heading--h2" href="muevete.html">Muévete</a></li>
+                        <li><a class="header__nav-menu heading--h2 header__nav-menu--active" href="descubre.html">Descubre</a></li>
+                    </ul>
+                </div>
+
+            </nav>
         </div>
     </header>
+
+  <!------------ Hero Banner --------------->  
+
     <main>
-
-        <!------------ Hero Banner --------------->
-
         <section class="hero">
             <div class="hero__background hero__background--descubre">
                 <div class="hero__block block">
@@ -78,9 +92,9 @@
                             <div class="gallery__images">
                                 <div class="gallery__item">
                                     <picture>
-                                        <source srcset="media/rioceleste.avif" type="image/avif">
-                                        <source srcset="media/rioceleste.webp" type="image/webp">
-                                        <img src="media/rioceleste.jpg" alt="Catarata del río Celeste con su agua turquesa">
+                                        <source srcset="media/rio-celeste.avif" type="image/avif">
+                                        <source srcset="media/rio-celeste.webp" type="image/webp">
+                                        <img src="media/rio-celeste.jpg" alt="Catarata del río Celeste con su agua turquesa">
                                     </picture>
                                     <button class="gallery__expand" type="button">
                                         <i class="ri-expand-diagonal-s-line" aria-hidden="true"></i>
