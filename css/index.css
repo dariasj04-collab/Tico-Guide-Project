@@ -265,6 +265,11 @@ button {
    align-items: center;
    gap: var(--size-xs);
    min-height: 2.75rem;
+   transition: opacity .3s;
+
+   &:hover {
+      opacity: 80%;
+   }
 }
 
 /* Shape Background */
@@ -427,7 +432,7 @@ button {
 .header__nav-menu {
    display: inline-block;
    padding-bottom: var(--size-xs);
-   background: url(../media/trazo-coral.svg);
+   background-image: url(../media/trazo-coral.svg);
    background-position: left bottom;
    background-size: 0% .6875rem;
    background-repeat: no-repeat;
@@ -605,7 +610,7 @@ button {
 /* =========== Destinations Section =========== */
 
 .destinations {
-   padding-block: var(--size-xl) var(--size-sm);
+   padding: var(--size-xl) var(--size-sm);
 }
 
 .destinations__block {
@@ -723,6 +728,11 @@ button {
    background-color: var(--color-surface);
    color: var(--color-green);
    cursor: pointer;
+   transition: opacity .3s;
+
+   &:hover{
+      opacity: 80%;
+   }
 
 }
 
@@ -848,6 +858,11 @@ button {
       display: flex;
       align-items: center;
       font: var(--font-p);
+      transition: opacity .3s;
+
+      &:hover {
+         opacity: 80%;
+      }
    }
 }
 
@@ -1286,6 +1301,11 @@ button {
    justify-content: center;
    align-items: center;
    cursor: pointer;
+   transition: opacity .3s;
+
+   &:hover{
+      opacity: 80%;
+   }
 }
 
 .descubre__column{
@@ -1381,6 +1401,12 @@ button {
    display: flex;
    align-items: center;
    justify-content: center;
+   transition: opacity .3s;
+
+   &:hover{
+      opacity: 80%;
+   }
+
 }
 
 /*============ Visit Advices Section =============*/
