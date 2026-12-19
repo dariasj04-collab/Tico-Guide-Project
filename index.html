@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
     <link rel="stylesheet" href="css/index.css">
     <script defer src="js/index.js"></script>
+    <script defer src="js/carrousel.js"></script>
     <link rel="icon" href="media/tico-guide-logo.svg" type="image/svg+xml">
     <!-- Primary Meta Tags -->
     <title>Tico Guide - Inicio</title>
@@ -143,8 +144,7 @@
                         <picture>
                             <source srcset="media/monteverde.avif" type="image/avif">
                             <source srcset="media/monteverde.webp" type="image/webp">
-                            <img src="media/monteverde.jpg"
-                                alt="Bosque nuboso de Monteverde cubierto de neblina">
+                            <img src="media/monteverde.jpg" alt="Bosque nuboso de Monteverde cubierto de neblina">
                         </picture>
                         <div class="destinations__content">
                             <span class="tag tag--mint">Puntarenas</span>
@@ -197,36 +197,26 @@
 
         <section class="route">
             <div class="route__block">
-        <!-- PEC 5: Photo slider. Changing the image when an arrow is clicked will be done with JavaScript -->
+                <!-- PEC 5: Photo slider. Changing the image when an arrow is clicked will be done with JavaScript -->
                 <div class="route__carousel">
                     <div class="shape shape--large">
                         <div class="shape__block"></div>
-                        <picture class="route__slide route__slide--active">
-                            <source srcset="media/teleferico.avif" type="image/avif">
-                            <source srcset="media/teleferico.webp" type="image/webp">
-                            <img class="route__img shape__img" src="media/teleferico.jpg"
-                                alt="Padre e hijo saludando al teleférico en el bosque">
-                        </picture>
-                        <picture class="route__slide">
-                            <source srcset="media/catarata-la-fortuna.avif" type="image/avif">
-                            <source srcset="media/catarata-la-fortuna.webp" type="image/webp">
-                            <img class="route__img shape__img" src="media/catarata-la-fortuna.jpg"
-                                alt="Viajera frente a la catarata de La Fortuna">
-                        </picture>
-                        <picture class="route__slide">
-                            <source srcset="media/avioneta.avif" type="image/avif">
-                            <source srcset="media/avioneta.webp" type="image/webp">
-                            <img class="route__img shape__img" src="media/avioneta.jpg"
-                                alt="Avioneta de vuelos internos en una pista entre montañas">
-                        </picture>
+                        <div class="route__slide" id="route-slide">
+                            <picture>
+                                <source srcset="media/teleferico.avif" type="image/avif">
+                                <source srcset="media/teleferico.webp" type="image/webp">
+                                <img class="route__img shape__img" src="media/teleferico.jpg"
+                                    alt="">
+                            </picture>
+                        </div>
                         <div class="shape__circle"></div>
                     </div>
                     <div class="route__controls">
-                        <button class="route__arrow" type="button">
+                        <button id="back-button" class="route__arrow" type="button">
                             <i class="ri-arrow-left-long-line"></i>
                         </button>
-                        <span class="route__counter">01 / 03</span>
-                        <button class="route__arrow" type="button">
+                        <span id="route-counter" class="route__counter">01 / 03</span>
+                        <button id="next-button" class="route__arrow" type="button">
                             <i class="ri-arrow-right-long-line"></i>
                         </button>
                     </div>
@@ -301,4 +291,5 @@
         </div>
     </footer>
 </body>
+
 </html>
