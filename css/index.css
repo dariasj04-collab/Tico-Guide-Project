@@ -14,6 +14,16 @@
    }
 }
 
+@keyframes mark-pulse {
+   from {
+      box-shadow: 0 0 0 0 var(--color-pink);
+   }
+
+   to {
+      box-shadow: 0 0 0 1rem transparent;
+   }
+}
+
 
 /*     Root    */
 
@@ -951,22 +961,44 @@ button {
    flex-wrap: wrap;
 }
 
-.regions__content-img {
-   max-width: 70%
+.regions__map{
+   position: relative;
+   width: 100%;
+
+   & .regions__content-img{
+      width: 100%;
+   }
 }
 
-.regions__content-mark {
-   border-radius: 100%;
+.marker {
+   position: absolute;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   width: 1.75rem;
+   height: 1.75rem;
+   transform: translate(-50%, -50%);
+   border-radius: 50%;
+   border: var(--border-strong);
+   background-color: var(--color-surface);
+   transition: width .3s, height .3s;
+}
+
+.marker--valle { left: 54%; top: 43%; }
+.marker--guanacaste { left: 13%; top: 29%; }
+.marker--puntarenas { left: 36%; top: 56%; }
+.marker--osa { left: 69%; top: 77%; }
+.marker--limon { left: 77%; top: 38%; }
+.marker--arenal { left: 40%; top: 15%; }
+
+.marker--active {
+   background-color: var(--color-pink);
    width: 2.25rem;
    height: 2.25rem;
-   display: none;
-
-}
-
-.regions__content-mark--active {
-   background-color: var(--color-pink);
-   width: 3rem;
-   height: 3rem;
+   animation-name: mark-pulse;
+   animation-duration: 1.6s;
+   animation-timing-function: ease-out;
+   animation-iteration-count: infinite;
 }
 
 .regions__cards {
@@ -1444,5 +1476,4 @@ button {
    flex-direction: row;
    align-items: center;
    gap: var(--size-xs);
-   
 }
