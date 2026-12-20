@@ -1,88 +1,99 @@
+/* Base paths of the photos shown in the carousel */
 const images = [
     'media/teleferico',
     'media/catarata-la-fortuna',
     'media/avioneta'
 ]
 
+/* Tracks which photo is shown (0 is the first one) and the automatic timer */
+let index = 0
+let interval
 
-let indice = 0
+/* Time when each picture is changing (3000 ms = 3 seconds) */
+const TIME = 3000
 
-let intervalo
-
-const TIEMPO = 4000
-
+/* Calling elements from the HTML by their id */
 const ROUTE_SLIDE = document.getElementById('route-slide')
 const NEXT_BUTTON = document.getElementById('next-button')
 const BACK_BUTTON = document.getElementById('back-button')
-const ROUTE__COUNTER = document.getElementById('route-counter')
-const ROUTE__STEPS = document.querySelectorAll('.route__step')
+const ROUTE_COUNTER = document.getElementById('route-counter')
 
+/* Route steps list found by their class */
+const ROUTE_STEPS = document.querySelectorAll('.route__step')
 
-// Escribe el picture con la imagen actual en sus tres formatos
-function mostrarImagen() {
-    let imagen = images[indice]
+/* Writes the current photo, updates the counter and highlights the step for this photo */
+function showImage() {
+    let image = images[index]
+    /* Shows the photo with its three formats */
     ROUTE_SLIDE.innerHTML = `
         <picture>
-            <source srcset="${imagen}.avif" type="image/avif">
-            <source srcset="${imagen}.webp" type="image/webp">
-            <img class="route__img shape__img" src="${imagen}.jpg" alt="Fotos de viajes por Costa Rica">
+            <source srcset="${image}.avif" type="image/avif">
+            <source srcset="${image}.webp" type="image/webp">
+            <img class="route__img shape__img" src="${image}.jpg" alt="Fotos de viajes por Costa Rica">
         </picture>
     `
+    /* Shows which photo we are on (we add 1 because the list starts at 0) */
+    ROUTE_COUNTER.textContent = `0${index + 1} / 0${images.length}`
 
-    ROUTE__COUNTER.textContent = `0${indice + 1} / 0${images.length}`
-
-    ROUTE__STEPS.forEach((step) => {
+    /* Removes all the active steps and shows only the one for the current photo */
+    ROUTE_STEPS.forEach((step) => {
         step.classList.remove('route__step--active')
     })
 
-    ROUTE__STEPS[indice].classList.add('route__step--active')
+    ROUTE_STEPS[index].classList.add('route__step--active')
 }
 
-// Pasa a la siguiente imagen
+/* Fades out the current photo, moves to the next one (or back to the first) and fades it in after 300 ms */
 function nextImage() {
     ROUTE_SLIDE.style.opacity = '0'
     setTimeout(() => {
-        indice++
-        if (indice >= images.length) {
-            indice = 0
+        index++
+        if (index >= images.length) {
+            index = 0
         }
-        mostrarImagen()
+        showImage()
         ROUTE_SLIDE.style.opacity = '100%'
     }, 300)
 }
 
-// Vuelve a la imagen anterior
+/* Fades out the current photo, moves to the previous one (or to the last) and fades it in after 300 ms */
 function backImage() {
     ROUTE_SLIDE.style.opacity = '0'
     setTimeout(() => {
-        indice--
-        if (indice < 0) {
-            indice = images.length - 1
+        index--
+        if (index < 0) {
+            index = images.length - 1
         }
-        mostrarImagen()
+        showImage()
         ROUTE_SLIDE.style.opacity = '100%'
     }, 300)
 }
 
-// Inicia el cambio automático
+/* Starts the automatic photo change */
 function startInterval() {
-    intervalo = setInterval(nextImage, TIEMPO)
+    interval = setInterval(nextImage, TIME)
 }
 
-// Detiene el cambio automático
+/* Stops the automatic photo change */
 function stopInterval() {
-    clearInterval(intervalo)
+    clearInterval(interval)
 }
 
-// Flechas
-NEXT_BUTTON.addEventListener('click', nextImage)
-BACK_BUTTON.addEventListener('click', backImage)
+/* Lets the user change the photo by clicking the arrows and restarts the timer,
+   so the photo doesn't change twice in a row */
+NEXT_BUTTON.addEventListener('click', () => {
+    nextImage()
+    stopInterval()
+    startInterval()
+})
 
-// Pausa al pasar el mouse por la imagen
-ROUTE_SLIDE.addEventListener('mouseenter', stopInterval)
-ROUTE_SLIDE.addEventListener('mouseleave', startInterval)
+BACK_BUTTON.addEventListener('click', () => {
+    backImage()
+    stopInterval()
+    startInterval()
+})
 
-// Arranca al cargar la página
+/* Starts the automatic photo change when the page loads */
 startInterval()
 
 
