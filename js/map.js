@@ -1,3 +1,4 @@
+/* Array of objects: one object per region with all the information to show in the HTML */
 const regions = [
     {
         name: 'Valle Central',
@@ -67,31 +68,42 @@ const regions = [
     }
 ]
 
-let indice = 0
-let intervalo
+/* Position of the region that is being shown, it starts at 0 because arrays start counting from 0 */
+let index = 0
 
-const TIEMPO = 3000
+/* Saves the setInterval so it can be stopped later with clearInterval */
+let interval
+
+/* Time when each region is changing (3000 ms = 3 seconds) */
+const TIME = 3000
+
+/* Calling elements from the HTML by their id */
 const REGION_HEADER = document.getElementById('region-header')
 const REGION_CARD = document.getElementById('region-card')
 const REGION_FACTS = document.getElementById('region-facts')
+
+/* Lists with the 6 region buttons and the 6 map markers, found by their class */
 const REGION_SELECTORS = document.querySelectorAll('.regions__selector')
 const REGION_MARKS = document.querySelectorAll('.marker')
 
-function mostrarRegion() {
-    let region = regions[indice]
+/* Shows the current region: writes its header, card and facts, and highlights it in the list and on the map */
+function showRegion() {
+    /* Selects the region to show right now and saves it in a short variable to use it more easily */
+    let region = regions[index]
 
-    // Arma las etiquetas recorriendo el array de tags
+    /* tagsHTML starts as an empty text, and += adds one <span> for each tag */
     let tagsHTML = ''
     region.tags.forEach((tag) => {
         tagsHTML += `<span class="tag tag--mint">${tag}</span>`
     })
 
+    /* Shows the selected region in the HTML with innerHTML */
     REGION_HEADER.innerHTML = `
         <div>
             <p class="eyebrow">Región seleccionada</p>
             <h3>${region.name}</h3>
         </div>
-        <p class="eyebrow">0${indice + 1} / 0${regions.length}</p>
+        <p class="eyebrow">0${index + 1} / 0${regions.length}</p>
     `
 
     REGION_CARD.innerHTML = `
@@ -125,57 +137,59 @@ function mostrarRegion() {
             <p>${region.stay}</p>
         </div>
     `
-    // Marca la región activa en la lista
+    /* Removes the active class from all buttons and adds it only to the current region */
     REGION_SELECTORS.forEach((selector) => {
         selector.classList.remove('regions__selector--active')
     })
-    REGION_SELECTORS[indice].classList.add('regions__selector--active')
+    REGION_SELECTORS[index].classList.add('regions__selector--active')
 
-    // Marca el punto activo en el mapa
+    /* Removes the active class from all circles and adds it only to the current region */
     REGION_MARKS.forEach((mark) => {
         mark.classList.remove('marker--active')
     })
-    REGION_MARKS[indice].classList.add('marker--active')
-
-    // Elegir una región desde la lista
-    REGION_SELECTORS.forEach((selector, i) => {
-        selector.addEventListener('click', () => {
-            indice = i
-            mostrarRegion()
-            stopInterval()
-            startInterval()
-        })
-    })
-
-    // Elegir una región desde el mapa
-    REGION_MARKS.forEach((mark, i) => {
-        mark.addEventListener('click', () => {
-            indice = i
-            mostrarRegion()
-            stopInterval()
-            startInterval()
-        })
-    })
+    REGION_MARKS[index].classList.add('marker--active')
 }
 
-// Pasa a la siguiente región
+/* Moves to the next region (and goes back to the first one at the end) */
 function nextRegion() {
-    indice++
-    if (indice >= regions.length) {
-        indice = 0
+    index++
+    if (index >= regions.length) {
+        index = 0
     }
-    mostrarRegion()
+    showRegion()
 }
 
+/* Starts the timer for the automatic region change */
 function startInterval() {
-    intervalo = setInterval(nextRegion, TIEMPO)
+    interval = setInterval(nextRegion, TIME)
 }
 
+/* Stops the timer for the automatic change */
 function stopInterval() {
-    clearInterval(intervalo)
+    clearInterval(interval)
 }
 
-// Muestra la primera región y arranca el cambio automático
-mostrarRegion()
+/* Clicking a button in the list shows its region (i is its position) and restarts the timer */
+REGION_SELECTORS.forEach((selector, i) => {
+    selector.addEventListener('click', () => {
+        index = i
+        showRegion()
+        stopInterval()
+        startInterval()
+    })
+})
+
+/* Clicking a circle on the map shows its region and restarts the timer */
+REGION_MARKS.forEach((mark, i) => {
+    mark.addEventListener('click', () => {
+        index = i
+        showRegion()
+        stopInterval()
+        startInterval()
+    })
+})
+
+/* This is the initial start of the map */
+showRegion()
 startInterval()
 
