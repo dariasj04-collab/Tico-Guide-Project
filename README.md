@@ -1,3 +1,7 @@
+<a id="español"></a>
+
+[English version](#english)
+
 # Tico Guide · Maquetación (PEC 4) e interacción con JavaScript (PEC 5)
 
 Guía turística de Costa Rica contada por un tico: destinos, rutas y consejos para viajar por el país como un local. Maquetación hecha a mano con **HTML semántico + CSS**, a partir del diseño de Figma de la PEC 3.
@@ -114,3 +118,134 @@ Los bloques que en la PEC 4 quedaron marcados como pendientes ya tienen su HTML,
 1. Abrí `index.html` con **Live Server** para ver los cambios al guardar.
 2. Mantené el HTML **semántico** (`header`, `nav`, `main`, `section`, `footer`) y los nombres de archivos y carpetas en minúsculas, sin números ni espacios.
 3. Usá siempre las variables del `:root` para colores, espacios y fuentes.
+
+## Uso de IA
+
+Usé Claude (IA) para resolver dudas de JavaScript en el mapa, el slider y la galería, sobre todo con lo que no vimos en clase y para conectar las partes del código. También me ayudó a redactar el README a partir de mis explicaciones, a traducirlo al inglés. El menú está hecho a partir del ejemplo de clase.
+
+---
+
+<a id="english"></a>
+
+# Tico Guide · Layout (PEC 4) and JavaScript interaction (PEC 5)
+
+[Versión en español](#español)
+
+A travel guide to Costa Rica told by a local: destinations, routes and tips to travel around the country like a "tico". Hand-coded layout with **semantic HTML + CSS**, based on the Figma design from PEC 3.
+
+- **Live site:** https://ticoguideproject.vercel.app/
+- **Figma design:** https://www.figma.com/design/E5v1DRZWB5AxgEvnhpmCH1/Tico-Guide-%E2%80%93-Dise%C3%B1o-final?node-id=0-1&t=kFi98xmlpUW54OB8-1
+
+## Architecture
+
+```mermaid
+flowchart LR
+    Design[Figma design · PEC 3] --> HTML[Semantic HTML pages]
+    HTML --> CSS[CSS · css/index.css]
+    HTML --> JS[JavaScript · js/menu.js, carrousel.js, map.js, gallery.js]
+    HTML --> Media[media · images / icons]
+```
+
+## Pages and navigation
+
+```mermaid
+flowchart TD
+    Inicio[Inicio · index.html] --> Explora[Explora · explora.html]
+    Inicio --> Planifica[Planifica · planifica.html]
+    Inicio --> Muevete[Muévete · muevete.html]
+    Inicio --> Descubre[Descubre · descubre.html]
+    Explora <--> Planifica
+    Planifica <--> Muevete
+    Muevete <--> Descubre
+```
+
+All pages share the same header (with a navigation menu to the 5 pages) and the same footer.
+
+| Page | Content |
+|---|---|
+| **Inicio** (Home) | Hero, search form (interest, region and duration), recommended destinations and the "Diseñá tu ruta" block with a slider |
+| **Explora** (Explore) | Hero, regions panel with a map, and recommended destinations |
+| **Planifica** (Plan) | Hero, suggested itineraries and options based on the days of the trip |
+| **Muévete** (Get around) | Hero, types of transport, popular routes ("¿Cómo llego?") and tips |
+| **Descubre** (Discover) | Hero, history and culture with a gallery, food and nature, national parks and responsible tourism |
+
+## Structure
+
+```
+Tico-Guide-Project/
+├── index.html
+├── explora.html
+├── planifica.html
+├── muevete.html
+├── descubre.html
+├── css/
+│   └── index.css      # root (variables) + styles for the whole site
+├── js/
+│   ├── menu.js        # mobile menu (all 5 pages)
+│   ├── carrousel.js   # "Diseñá tu ruta" slider (Inicio)
+│   ├── map.js         # regions map (Explora)
+│   └── gallery.js     # gallery viewer (Descubre)
+```
+
+## Reusable components
+
+All sizes, colors and fonts come from the `:root` variables (colors, `--size-*`, `--radius-*`, `--font-*`). Class names follow the **BEM** methodology.
+
+- **Buttons** `.btn` with the variants `--green`, `--light` and `--outline`.
+- **Tags** `.tag` with the variants `--mint`, `--pink` and `--yellow`, grouped with `.tag-group`.
+- **Arrow link** `.link-arrow`.
+- **Decorative shape** `.shape` (photo + coral block + yellow circle) with the variants `--large` and `--small`.
+- **Cards** for destinations, itineraries, transport, routes and tips, all with the same image + content structure.
+- **Header** with a desktop menu and a mobile menu (`.popup-menu`), and a **footer** shared by the 5 pages.
+- **Containers** `.block` (964px max width) and `.section`.
+
+## Changes from the design
+
+- The `:root` sizes are used even when they don't match Figma pixel by pixel, to keep a consistent spacing scale.
+- **Hover** states were added to links and buttons, plus an animated underline in the menu.
+- The design was adapted to **mobile**: hamburger menu from 820px and cards in one column.
+- Some photos were replaced with others that fit the content of each section better (Planifica, Muévete, Explora and the Descubre gallery).
+- Images were optimized (2000px max and under 900 KB) and served as `.avif`, `.webp` and `.jpg`.
+
+## JavaScript interactions (PEC 5)
+
+All the JavaScript is in external files inside `js/`, and each page loads only the files it needs. Events are added with `addEventListener` (no `onclick` in the HTML).
+
+| Interaction | Page | File | How it works |
+|---|---|---|---|
+| **Responsive menu** | All 5 | `menu.js` | From 820px the hamburger button appears. Clicking it adds the `popup-menu--active` class, which shows the full screen menu; the X removes it. |
+| **"Diseñá tu ruta" slider** | Inicio | `carrousel.js` | Photos change on their own every 3 seconds with `setInterval` and a fade. The arrows move to the next or previous photo and restart the timer. The counter and the active step change together with the photo. |
+| **Regions map** | Explora | `map.js` | The 6 regions are stored in an array of objects. The card is written with `innerHTML` and changes on its own every 3 seconds. A region can be selected from the list or from the map markers, and all three stay in sync. |
+| **Gallery (lightbox)** | Descubre | `gallery.js` | The expand button opens the photo in a full screen viewer, with its name and a counter. The arrows move between photos and the X closes the viewer. |
+
+Also, the **Buscar** (Search) button in the Inicio search form takes the user to the Planifica itineraries (with the form `action`, no JavaScript).
+
+### Slider and map flow
+
+```mermaid
+flowchart LR
+    Load[Page load] --> Show[Show photo or region by index]
+    Show --> Timer[setInterval every 3 s]
+    Timer --> Next[index + 1, back to 0 at the end]
+    Next --> Show
+    Click[Click on arrow, list or map] --> Change[Change index and restart the timer]
+    Change --> Show
+```
+
+## PEC 4 blocks finished
+
+The blocks that were marked as pending in PEC 4 now have their HTML, styles and JavaScript:
+
+- **"Diseñá tu ruta" slider** (Inicio): automatic change, arrows, counter and active step.
+- **Regions panel** (Explora): the 6 regions with their content, automatic change, selection from the list and from the map, and animated map markers.
+- **Gallery** (Descubre): full screen viewer with arrows, counter and photo name.
+
+## How to work on the project
+
+1. Open `index.html` with **Live Server** to see the changes when saving.
+2. Keep the HTML **semantic** (`header`, `nav`, `main`, `section`, `footer`) and file and folder names in lowercase, with no numbers or spaces.
+3. Always use the `:root` variables for colors, spacing and fonts.
+
+## AI use
+
+I used Claude (AI) to solve JavaScript doubts in the map, the slider and the gallery, mostly with things we didn't see in class and to connect the parts of the code. It also helped me write the README from my explanations, translate it into English. The menu is based on the class example.

@@ -1,4 +1,6 @@
-/* Array of objects: one object per region with all the information to show in the HTML */
+/* AI use: I used Claude (AI) to solve my doubts about how to sync the region list, the map markers and the card, and how to connect my code sections so the functions worked together */
+
+/* Array of objects, one object per region with all the card information to show in the HTML */
 const regions = [
     {
         name: 'Valle Central',
@@ -74,7 +76,7 @@ let index = 0
 /* Saves the setInterval so it can be stopped later with clearInterval */
 let interval
 
-/* Time when each region is changing (3000 ms = 3 seconds) */
+/* Time between each region change (3000 ms = 3 seconds) */
 const TIME = 3000
 
 /* Calling elements from the HTML by their id */

@@ -1,13 +1,19 @@
-/* Photo paths and the name of each photo, shown in the viewer */
-const images = [
-    'media/rio-celeste',
-    'media/nauyaca',
-    'media/playa-conchal'
-]
-const names = [
-    'Catarata del Río Celeste',
-    'Cataratas Nauyaca',
-    'Playa Conchal'
+/* Image paths and names of the photos shown in the viewer */
+const media = [
+    {
+        image: 'media/rio-celeste',
+        name: 'Catarata del Río Celeste'
+    },
+
+    {
+        image: 'media/nauyaca',
+        name: 'Cataratas Nauyaca'
+    },
+
+    {
+        image: 'media/playa-conchal',
+        name: 'Playa Conchal'
+    }
 ]
 
 /* Tracks which photo is shown (0 is the first one) */
@@ -27,20 +33,19 @@ const EXPAND_BUTTONS = document.querySelectorAll('.gallery__expand')
 
 /* Loads the selected photo in the viewer with its image, name and counter */
 function showImage() {
-    let image = images[index]
+    let image = media[index]
     VIEWER_IMAGE.innerHTML = `
-        <picture>
-            <source srcset="${image}.avif" type="image/avif">
-            <source srcset="${image}.webp" type="image/webp">
-            <img src="${image}.jpg" alt="${names[index]}">
+       <picture>
+            <source srcset="${image.image}.avif" type="image/avif">
+            <source srcset="${image.image}.webp" type="image/webp">
+            <img src="${image.image}.jpg" alt="${image.name}">
         </picture>
     `
-    
-    VIEWER_COUNTER.textContent = `0${index + 1} / 0${images.length}`
-    VIEWER_NAME.textContent = names[index]
+    VIEWER_COUNTER.textContent = `0${index + 1} / 0${media.length}`
+    VIEWER_NAME.textContent = image.name
 }
 
-/* Opens the viewer showing the photo of the button clicked */
+/* Opens the viewer showing the photo of the button clicked. The i of forEach tells which button was clicked; I checked it on MDN and with AI help */
 EXPAND_BUTTONS.forEach((button, i) => {
     button.addEventListener('click', () => {
         index = i
@@ -52,7 +57,7 @@ EXPAND_BUTTONS.forEach((button, i) => {
 /* Moves to the next photo with the right arrow (back to the first one at the end) */
 VIEWER_NEXT.addEventListener('click', () => {
     index++
-    if (index >= images.length) {
+    if (index >= media.length) {
         index = 0
     }
     showImage()
@@ -62,7 +67,7 @@ VIEWER_NEXT.addEventListener('click', () => {
 VIEWER_BACK.addEventListener('click', () => {
     index--
     if (index < 0) {
-        index = images.length - 1
+        index = media.length - 1
     }
     showImage()
 })

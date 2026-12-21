@@ -1,4 +1,4 @@
-/* Base paths of the photos shown in the carousel */
+/* Image paths of the photos shown in the carousel */
 const images = [
     'media/teleferico',
     'media/catarata-la-fortuna',
@@ -9,7 +9,7 @@ const images = [
 let index = 0
 let interval
 
-/* Time when each picture is changing (3000 ms = 3 seconds) */
+/* Time between each photo change (3000 ms = 3 seconds) */
 const TIME = 3000
 
 /* Calling elements from the HTML by their id */
@@ -33,6 +33,7 @@ function showImage() {
         </picture>
     `
     /* Shows which photo we are on (we add 1 because the list starts at 0) */
+    /* The counter didn't work because this code was outside the function. Claude (AI) helped me find it by checking my code */
     ROUTE_COUNTER.textContent = `0${index + 1} / 0${images.length}`
 
     /* Removes all the active steps and shows only the one for the current photo */
@@ -81,6 +82,7 @@ function stopInterval() {
 
 /* Lets the user change the photo by clicking the arrows and restarts the timer,
    so the photo doesn't change twice in a row */
+/* Each arrow has only one click listener. I had two on the next button and it skipped two photos. Claude (AI) helped me find it by checking the prototype and my code */
 NEXT_BUTTON.addEventListener('click', () => {
     nextImage()
     stopInterval()
