@@ -1,4 +1,4 @@
-# Tico Guide · Maquetación (PEC 4)
+# Tico Guide · Maquetación (PEC 4) e interacción con JavaScript (PEC 5)
 
 Guía turística de Costa Rica contada por un tico: destinos, rutas y consejos para viajar por el país como un local. Maquetación hecha a mano con **HTML semántico + CSS**, a partir del diseño de Figma de la PEC 3.
 
@@ -11,7 +11,7 @@ Guía turística de Costa Rica contada por un tico: destinos, rutas y consejos p
 flowchart LR
     Diseno[Diseño Figma · PEC 3] --> HTML[Páginas HTML semánticas]
     HTML --> CSS[CSS · css/index.css]
-    HTML --> JS[JavaScript · js/index.js]
+    HTML --> JS[JavaScript · js/menu.js, carrousel.js, map.js, gallery.js]
     HTML --> Media[media · imágenes / iconos]
 ```
 
@@ -50,8 +50,10 @@ Tico-Guide-Project/
 ├── css/
 │   └── index.css      # root (variables) + estilos de todo el sitio
 ├── js/
-│   └── index.js       # menú móvil
-└── media/             # imágenes (.avif, .webp, .jpg) e iconos .svg
+│   ├── menu.js        # menú móvil (las 5 páginas)
+│   ├── carrousel.js   # slider "Diseñá tu ruta" (Inicio)
+│   ├── map.js         # mapa de regiones (Explora)
+│   └── gallery.js     # visor de la galería (Descubre)
 ```
 
 ## Componentes reutilizables
@@ -74,15 +76,38 @@ Todas las medidas, colores y fuentes salen de las variables del `:root` (colores
 - Algunas fotos se cambiaron por otras más acordes al contenido de cada sección (Planifica, Muévete, Explora y la galería de Descubre).
 - Las imágenes se optimizaron (máximo 2000px y menos de 900 KB) y se sirven en `.avif`, `.webp` y `.jpg`.
 
-## Bloques pendientes para la PEC 5
+## Interacciones con JavaScript (PEC 5)
 
-Estos bloques tienen la estructura lista y están marcados con un comentario `<!-- PEC 5 -->` en el HTML:
+Todo el JavaScript está en archivos externos dentro de `js/`, y cada página carga solo los que necesita. Los eventos se agregan con `addEventListener` (sin `onclick` en el HTML).
 
-- **Slider "Diseñá tu ruta"** (Inicio): cambio de foto y paso activo con las flechas.
-- **Panel de regiones** (Explora): cambio de región al hacer clic; faltan las regiones 02 a 06.
-- **Galería** (Descubre): abrir cada foto en grande.
+| Interacción | Página | Archivo | Cómo funciona |
+|---|---|---|---|
+| **Menú responsive** | Las 5 | `menu.js` | Desde 820px aparece el botón hamburguesa. Al hacer clic se agrega la clase `popup-menu--active`, que muestra el menú a pantalla completa; la X la quita. |
+| **Slider "Diseñá tu ruta"** | Inicio | `carrousel.js` | Las fotos cambian solas cada 3 segundos con `setInterval` y un fundido. Las flechas pasan a la foto siguiente o anterior y reinician el tiempo. El contador y el paso activo cambian junto con la foto. |
+| **Mapa de regiones** | Explora | `map.js` | Las 6 regiones están en un array de objetos. La tarjeta se escribe con `innerHTML` y cambia sola cada 3 segundos. Se puede elegir una región desde la lista o desde los puntos del mapa, y los tres se mantienen sincronizados. |
+| **Galería (lightbox)** | Descubre | `gallery.js` | El botón de ampliar abre la foto en un visor a pantalla completa, con su nombre y un contador. Las flechas pasan de una foto a otra y la X cierra el visor. |
 
-El menú móvil ya funciona con JavaScript.
+Además, el botón **Buscar** del buscador de Inicio lleva a los itinerarios de Planifica (con el `action` del formulario, sin JavaScript).
+
+### Flujo del slider y el mapa
+
+```mermaid
+flowchart LR
+    Carga[Carga de la página] --> Mostrar[Mostrar foto o región según index]
+    Mostrar --> Timer[setInterval cada 3 s]
+    Timer --> Siguiente[index + 1, vuelve a 0 al final]
+    Siguiente --> Mostrar
+    Clic[Clic en flecha, lista o mapa] --> Cambiar[Cambiar index y reiniciar el tiempo]
+    Cambiar --> Mostrar
+```
+
+## Bloques de la PEC 4 terminados
+
+Los bloques que en la PEC 4 quedaron marcados como pendientes ya tienen su HTML, sus estilos y su JavaScript:
+
+- **Slider "Diseñá tu ruta"** (Inicio): cambio automático, flechas, contador y paso activo.
+- **Panel de regiones** (Explora): las 6 regiones con su contenido, cambio automático, selección desde la lista y desde el mapa, y puntos del mapa con animación.
+- **Galería** (Descubre): visor a pantalla completa con flechas, contador y nombre de la foto.
 
 ## Cómo trabajar
 

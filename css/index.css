@@ -41,6 +41,7 @@
    --color-hero-overlay: linear-gradient(90deg, rgba(20, 52, 42, .88) 0%, rgba(20, 52, 42, .62) 55%, rgba(20, 52, 42, .25) 100%);
    --color-light-soft: rgba(245, 240, 230, .1);
    --color-light-line: rgba(245, 240, 230, .2);
+   --color-overlay: rgba(32, 80, 65, .92);
 
 
 
@@ -69,7 +70,6 @@
    --radius-pill: 100px;
    --radius-shape: 10rem 10rem 10rem 1.75rem;
 
-
    /* Details */
 
    --border: 1px solid rgba(32, 80, 65, .2);
@@ -77,7 +77,6 @@
    --shadow: 0 1.25rem 2.5rem rgba(20, 52, 42, .22);
    --shadow-strong: 0 1.75rem 3rem rgba(20, 52, 42, .3);
    --tracking: .16em;
-
 
    /*   Fonts   */
 
@@ -88,7 +87,6 @@
    --font-p: 400 .9375rem "Manrope", sans-serif;
    --font-link: 500 .9375rem "Manrope", sans-serif;
    --font-label: 700 .75rem "Manrope", sans-serif;
-
 }
 
 /* Animation */
@@ -984,12 +982,24 @@ button {
    transition: width .3s, height .3s;
 }
 
-.marker--valle { left: 54%; top: 43%; }
-.marker--guanacaste { left: 13%; top: 29%; }
-.marker--puntarenas { left: 36%; top: 56%; }
-.marker--osa { left: 69%; top: 77%; }
-.marker--limon { left: 77%; top: 38%; }
-.marker--arenal { left: 40%; top: 15%; }
+.marker--valle { 
+   left: 54%; top: 43%; 
+}
+.marker--guanacaste { 
+   left: 13%; top: 29%; 
+}
+.marker--puntarenas { 
+   left: 36%; top: 56%; 
+}
+.marker--osa { 
+   left: 69%; top: 77%; 
+}
+.marker--limon { 
+   left: 77%; top: 38%; 
+}
+.marker--arenal { 
+   left: 40%; top: 15%; 
+}
 
 .marker--active {
    background-color: var(--color-pink);
@@ -1476,4 +1486,81 @@ button {
    flex-direction: row;
    align-items: center;
    gap: var(--size-xs);
+}
+
+/*================= Viewer ====================*/
+
+.viewer {
+   position: fixed;
+   top: 0;
+   left: 0;
+   width: 100vw;
+   height: 100vh;
+   background-color: var(--color-overlay);
+   display: none;
+   justify-content: center;
+   align-items: center;
+   padding: var(--size-xl);
+   z-index: 20;
+
+   &.viewer--active {
+      display: flex;
+   }
+}
+
+.viewer__content {
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   gap: var(--size-md);
+}
+
+.viewer__image img {
+   max-width: 100%;
+   max-height: 75vh;
+   border-radius: var(--radius-card);
+   box-shadow: var(--shadow);
+}
+
+.viewer__caption {
+   display: flex;
+   align-items: center;
+   gap: var(--size-sm);
+   color: var(--color-light);
+
+   & .eyebrow {
+      color: var(--color-yellow);
+   }
+}
+
+.viewer__button {
+   position: absolute;
+   width: 3rem;
+   height: 3rem;
+   border-radius: 50%;
+   background-color: var(--color-surface);
+   color: var(--color-green);
+   font-size: 1.25rem;
+   transition: opacity .3s;
+
+   &:hover {
+      opacity: 80%;
+   }
+}
+
+.viewer__button--close {
+   top: var(--size-sm);
+   right: var(--size-sm);
+}
+
+.viewer__button--back {
+   left: var(--size-sm);
+   top: 50%;
+   transform: translateY(-50%);
+}
+
+.viewer__button--next {
+   right: var(--size-sm);
+   top: 50%;
+   transform: translateY(-50%);
 }

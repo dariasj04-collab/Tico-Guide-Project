@@ -1,0 +1,73 @@
+/* Photo paths and the name of each photo, shown in the viewer */
+const images = [
+    'media/rio-celeste',
+    'media/nauyaca',
+    'media/playa-conchal'
+]
+const names = [
+    'Catarata del Río Celeste',
+    'Cataratas Nauyaca',
+    'Playa Conchal'
+]
+
+/* Tracks which photo is shown (0 is the first one) */
+let index = 0
+
+/* Calling elements from the HTML by their id */
+const VIEWER = document.getElementById('viewer')
+const VIEWER_IMAGE = document.getElementById('viewer-image')
+const VIEWER_COUNTER = document.getElementById('viewer-counter')
+const VIEWER_NAME = document.getElementById('viewer-name')
+const VIEWER_CLOSE = document.getElementById('viewer-close')
+const VIEWER_NEXT = document.getElementById('viewer-next')
+const VIEWER_BACK = document.getElementById('viewer-back')
+
+/* Gallery buttons that open the photo in full size */
+const EXPAND_BUTTONS = document.querySelectorAll('.gallery__expand')
+
+/* Loads the selected photo in the viewer with its image, name and counter */
+function showImage() {
+    let image = images[index]
+    VIEWER_IMAGE.innerHTML = `
+        <picture>
+            <source srcset="${image}.avif" type="image/avif">
+            <source srcset="${image}.webp" type="image/webp">
+            <img src="${image}.jpg" alt="${names[index]}">
+        </picture>
+    `
+    
+    VIEWER_COUNTER.textContent = `0${index + 1} / 0${images.length}`
+    VIEWER_NAME.textContent = names[index]
+}
+
+/* Opens the viewer showing the photo of the button clicked */
+EXPAND_BUTTONS.forEach((button, i) => {
+    button.addEventListener('click', () => {
+        index = i
+        showImage()
+        VIEWER.classList.add('viewer--active')
+    })
+})
+
+/* Moves to the next photo with the right arrow (back to the first one at the end) */
+VIEWER_NEXT.addEventListener('click', () => {
+    index++
+    if (index >= images.length) {
+        index = 0
+    }
+    showImage()
+})
+
+/* Moves to the previous photo with the left arrow (to the last one at the start) */
+VIEWER_BACK.addEventListener('click', () => {
+    index--
+    if (index < 0) {
+        index = images.length - 1
+    }
+    showImage()
+})
+
+/* Closes the viewer when the close icon is clicked */
+VIEWER_CLOSE.addEventListener('click', () => {
+    VIEWER.classList.remove('viewer--active')
+})
