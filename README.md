@@ -15,7 +15,7 @@ Guía turística de Costa Rica contada por un tico: destinos, rutas y consejos p
 flowchart LR
     Diseno[Diseño Figma · PEC 3] --> HTML[Páginas HTML semánticas]
     HTML --> CSS[CSS · css/index.css]
-    HTML --> JS[JavaScript · js/menu.js, carrousel.js, map.js, gallery.js]
+    HTML --> JS[JavaScript · js/menu.js, carousel.js, map.js, gallery.js]
     HTML --> Media[media · imágenes / iconos]
 ```
 
@@ -55,7 +55,7 @@ Tico-Guide-Project/
 │   └── index.css      # root (variables) + estilos de todo el sitio
 ├── js/
 │   ├── menu.js        # menú móvil (las 5 páginas)
-│   ├── carrousel.js   # slider "Diseñá tu ruta" (Inicio)
+│   ├── carousel.js   # slider "Diseñá tu ruta" (Inicio)
 │   ├── map.js         # mapa de regiones (Explora)
 │   └── gallery.js     # visor de la galería (Descubre)
 ```
@@ -87,7 +87,7 @@ Todo el JavaScript está en archivos externos dentro de `js/`, y cada página ca
 | Interacción | Página | Archivo | Cómo funciona |
 |---|---|---|---|
 | **Menú responsive** | Las 5 | `menu.js` | Desde 820px aparece el botón hamburguesa. Al hacer clic se agrega la clase `popup-menu--active`, que muestra el menú a pantalla completa; la X la quita. |
-| **Slider "Diseñá tu ruta"** | Inicio | `carrousel.js` | Las fotos cambian solas cada 3 segundos con `setInterval` y un fundido. Las flechas pasan a la foto siguiente o anterior y reinician el tiempo. El contador y el paso activo cambian junto con la foto. |
+| **Slider "Diseñá tu ruta"** | Inicio | `carousel.js` | Las fotos cambian solas cada 3 segundos con `setInterval` y un fundido. Las flechas pasan a la foto siguiente o anterior y reinician el tiempo. El contador y el paso activo cambian junto con la foto. |
 | **Mapa de regiones** | Explora | `map.js` | Las 6 regiones están en un array de objetos. La tarjeta se escribe con `innerHTML` y cambia sola cada 3 segundos. Se puede elegir una región desde la lista o desde los puntos del mapa, y los tres se mantienen sincronizados. |
 | **Galería (lightbox)** | Descubre | `gallery.js` | El botón de ampliar abre la foto en un visor a pantalla completa, con su nombre y un contador. Las flechas pasan de una foto a otra y la X cierra el visor. |
 
@@ -142,7 +142,7 @@ A travel guide to Costa Rica told by a local: destinations, routes and tips to t
 flowchart LR
     Design[Figma design · PEC 3] --> HTML[Semantic HTML pages]
     HTML --> CSS[CSS · css/index.css]
-    HTML --> JS[JavaScript · js/menu.js, carrousel.js, map.js, gallery.js]
+    HTML --> JS[JavaScript · js/menu.js, carousel.js, map.js, gallery.js]
     HTML --> Media[media · images / icons]
 ```
 
@@ -182,7 +182,7 @@ Tico-Guide-Project/
 │   └── index.css      # root (variables) + styles for the whole site
 ├── js/
 │   ├── menu.js        # mobile menu (all 5 pages)
-│   ├── carrousel.js   # "Diseñá tu ruta" slider (Inicio)
+│   ├── carousel.js   # "Diseñá tu ruta" slider (Inicio)
 │   ├── map.js         # regions map (Explora)
 │   └── gallery.js     # gallery viewer (Descubre)
 ```
@@ -214,7 +214,7 @@ All the JavaScript is in external files inside `js/`, and each page loads only t
 | Interaction | Page | File | How it works |
 |---|---|---|---|
 | **Responsive menu** | All 5 | `menu.js` | From 820px the hamburger button appears. Clicking it adds the `popup-menu--active` class, which shows the full screen menu; the X removes it. |
-| **"Diseñá tu ruta" slider** | Inicio | `carrousel.js` | Photos change on their own every 3 seconds with `setInterval` and a fade. The arrows move to the next or previous photo and restart the timer. The counter and the active step change together with the photo. |
+| **"Diseñá tu ruta" slider** | Inicio | `carousel.js` | Photos change on their own every 3 seconds with `setInterval` and a fade. The arrows move to the next or previous photo and restart the timer. The counter and the active step change together with the photo. |
 | **Regions map** | Explora | `map.js` | The 6 regions are stored in an array of objects. The card is written with `innerHTML` and changes on its own every 3 seconds. A region can be selected from the list or from the map markers, and all three stay in sync. |
 | **Gallery (lightbox)** | Descubre | `gallery.js` | The expand button opens the photo in a full screen viewer, with its name and a counter. The arrows move between photos and the X closes the viewer. |
 

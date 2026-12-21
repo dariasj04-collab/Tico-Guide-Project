@@ -1,5 +1,5 @@
 /* Image paths and names of the photos shown in the viewer */
-const media = [
+const photos = [
     {
         image: 'media/rio-celeste',
         name: 'Catarata del Río Celeste'
@@ -33,16 +33,16 @@ const EXPAND_BUTTONS = document.querySelectorAll('.gallery__expand')
 
 /* Loads the selected photo in the viewer with its image, name and counter */
 function showImage() {
-    let image = media[index]
+    let photo = photos[index]
     VIEWER_IMAGE.innerHTML = `
        <picture>
-            <source srcset="${image.image}.avif" type="image/avif">
-            <source srcset="${image.image}.webp" type="image/webp">
-            <img src="${image.image}.jpg" alt="${image.name}">
+            <source srcset="${photo.image}.avif" type="image/avif">
+            <source srcset="${photo.image}.webp" type="image/webp">
+            <img src="${photo.image}.jpg" alt="${photo.name}">
         </picture>
     `
-    VIEWER_COUNTER.textContent = `0${index + 1} / 0${media.length}`
-    VIEWER_NAME.textContent = image.name
+    VIEWER_COUNTER.textContent = `0${index + 1} / 0${photos.length}`
+    VIEWER_NAME.textContent = photo.name
 }
 
 /* Opens the viewer showing the photo of the button clicked. The i of forEach tells which button was clicked; I checked it on MDN and with AI help */
@@ -57,7 +57,7 @@ EXPAND_BUTTONS.forEach((button, i) => {
 /* Moves to the next photo with the right arrow (back to the first one at the end) */
 VIEWER_NEXT.addEventListener('click', () => {
     index++
-    if (index >= media.length) {
+    if (index >= photos.length) {
         index = 0
     }
     showImage()
@@ -67,7 +67,7 @@ VIEWER_NEXT.addEventListener('click', () => {
 VIEWER_BACK.addEventListener('click', () => {
     index--
     if (index < 0) {
-        index = media.length - 1
+        index = photos.length - 1
     }
     showImage()
 })
