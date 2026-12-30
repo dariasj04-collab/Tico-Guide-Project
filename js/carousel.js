@@ -29,7 +29,7 @@ function showImage() {
         <picture>
             <source srcset="${image}.avif" type="image/avif">
             <source srcset="${image}.webp" type="image/webp">
-            <img class="route__img shape__img" src="${image}.jpg" alt="Fotos de viajes por Costa Rica">
+            <img loading="lazy" class="route__img shape__img" src="${image}.jpg" alt="Fotos de viajes por Costa Rica">
         </picture>
     `
     /* Shows which photo we are on (we add 1 because the list starts at 0) */

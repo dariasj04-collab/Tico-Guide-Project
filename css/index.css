@@ -145,27 +145,27 @@ a {
 }
 
 h1,
-.heading--h1 {
+.heading--xl {
    font: var(--font-h1);
 }
 
 h2,
-.heading--h2 {
+.heading--lg {
    font: var(--font-h2);
 }
 
 h3,
-.heading--h3 {
+.heading--md {
    font: var(--font-h3);
 }
 
 h4,
-.heading--h4 {
+.heading--sm {
    font: var(--font-h4);
 }
 
 h1, h2, h3, h4,
-.heading--h1, .heading--h2, .heading--h3, .heading--h4 {
+.heading--xl, .heading--lg, .heading--md, .heading--sm {
    line-height: 1.1;
 }
 
@@ -368,7 +368,7 @@ button {
    display: flex;
    flex-direction: column;
 
-   & .heading--h4 {
+   & .heading--sm {
       font-weight: 600;
    }
 }

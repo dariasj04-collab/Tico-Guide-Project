@@ -38,7 +38,7 @@ function showImage() {
        <picture>
             <source srcset="${photo.image}.avif" type="image/avif">
             <source srcset="${photo.image}.webp" type="image/webp">
-            <img src="${photo.image}.jpg" alt="${photo.name}">
+            <img loading="lazy" src="${photo.image}.jpg" alt="${photo.name}">
         </picture>
     `
     VIEWER_COUNTER.textContent = `0${index + 1} / 0${photos.length}`

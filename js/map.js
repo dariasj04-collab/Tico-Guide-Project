@@ -112,7 +112,7 @@ function showRegion() {
         <picture>
             <source srcset="${region.image}.avif" type="image/avif">
             <source srcset="${region.image}.webp" type="image/webp">
-            <img src="${region.image}.jpg" alt="${region.alt}">
+            <img loading="lazy" src="${region.image}.jpg" alt="${region.alt}">
         </picture>
         <div class="regions__cards-body">
             <p>${region.description}</p>
