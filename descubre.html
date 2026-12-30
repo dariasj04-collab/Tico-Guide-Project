@@ -38,7 +38,7 @@
     <!---------------- Header ------------------>
     <header class="header">
         <div class="header__block block">
-            <a href="index.html" class="header__brand">
+            <a href="index.html" class="header__brand" title="Tico Guide, ir a Inicio">
                 <img src="media/tico-guide-logo.svg" class="header__logo" alt="">
                 <span class="header__slogan">
                     <span class="heading--sm">Tico Guide</span>
@@ -47,23 +47,23 @@
             </a>
             <nav>
                 <ul class="header__nav">
-                    <li><a class="header__nav-menu" href="index.html">Inicio</a></li>
-                    <li><a class="header__nav-menu" href="explora.html">Explora</a></li>
-                    <li><a class="header__nav-menu" href="planifica.html">Planifica</a></li>
-                    <li><a class="header__nav-menu" href="muevete.html">Muévete</a></li>
-                    <li><a class="header__nav-menu header__nav-menu--active" href="descubre.html">Descubre</a></li>
+                    <li><a class="header__nav-menu" href="index.html" title="Ir a Inicio">Inicio</a></li>
+                    <li><a class="header__nav-menu" href="explora.html" title="Ir a Explora">Explora</a></li>
+                    <li><a class="header__nav-menu" href="planifica.html" title="Ir a Planifica">Planifica</a></li>
+                    <li><a class="header__nav-menu" href="muevete.html" title="Ir a Muévete">Muévete</a></li>
+                    <li><a class="header__nav-menu header__nav-menu--active" href="descubre.html" title="Ir a Descubre">Descubre</a></li>
                 </ul>
-                <button class="header__burger" type="button" id="trigger-menu"><i class="ri-menu-line"></i></button>
+                <button class="header__burger" type="button" id="trigger-menu" title="Abrir menú"><i class="ri-menu-line"></i></button>
                 <div class="popup-menu" id="popup-menu">
-                    <button class="popup-menu__close" type="button" id="close-menu"><i
+                    <button class="popup-menu__close" type="button" id="close-menu" title="Cerrar menú"><i
                             class="ri-close-line"></i></button>
                     <ul class="popup-menu__nav anim-appear">
-                        <li><a class="header__nav-menu heading--lg" href="index.html">Inicio</a></li>
-                        <li><a class="header__nav-menu heading--lg" href="explora.html">Explora</a></li>
-                        <li><a class="header__nav-menu heading--lg" href="planifica.html">Planifica</a></li>
-                        <li><a class="header__nav-menu heading--lg" href="muevete.html">Muévete</a></li>
+                        <li><a class="header__nav-menu heading--lg" href="index.html" title="Ir a Inicio">Inicio</a></li>
+                        <li><a class="header__nav-menu heading--lg" href="explora.html" title="Ir a Explora">Explora</a></li>
+                        <li><a class="header__nav-menu heading--lg" href="planifica.html" title="Ir a Planifica">Planifica</a></li>
+                        <li><a class="header__nav-menu heading--lg" href="muevete.html" title="Ir a Muévete">Muévete</a></li>
                         <li><a class="header__nav-menu heading--lg header__nav-menu--active"
-                                href="descubre.html">Descubre</a></li>
+                                href="descubre.html" title="Ir a Descubre">Descubre</a></li>
                     </ul>
                 </div>
 
@@ -106,7 +106,7 @@
                         <h2>Más que “pura vida”</h2>
                         <p>Costumbres, expresiones y pequeñas claves para comprender la vida cotidiana costarricense.
                         </p>
-                        <a href="#park" class="link-arrow">Leer historia <i class="ri-arrow-right-long-line"></i></a>
+                        <a href="#park" class="link-arrow" title="Ver parques nacionales">Leer historia <i class="ri-arrow-right-long-line"></i></a>
 
                         <div class="gallery">
                             <div class="gallery__header">
@@ -121,7 +121,7 @@
                                         <img loading="lazy" src="media/rio-celeste.jpg"
                                             alt="Catarata del río Celeste con su agua turquesa">
                                     </picture>
-                                    <button class="gallery__expand" type="button">
+                                    <button class="gallery__expand" type="button" title="Ampliar foto de Río Celeste">
                                         <i class="ri-expand-diagonal-s-line"></i>
                                     </button>
                                 </div>
@@ -131,7 +131,7 @@
                                         <source srcset="media/nauyaca.webp" type="image/webp">
                                         <img loading="lazy" src="media/nauyaca.jpg" alt="Cataratas Nauyaca entre la vegetación">
                                     </picture>
-                                    <button class="gallery__expand" type="button">
+                                    <button class="gallery__expand" type="button" title="Ampliar foto de Nauyaca">
                                         <i class="ri-expand-diagonal-s-line"></i>
                                     </button>
                                 </div>
@@ -142,16 +142,16 @@
                                         <img loading="lazy" src="media/playa-conchal.jpg"
                                             alt="Playa Conchal en Guanacaste, con arena clara de conchas y agua turquesa">
                                     </picture>
-                                    <button class="gallery__expand" type="button">
+                                    <button class="gallery__expand" type="button" title="Ampliar foto de Playa Conchal">
                                         <i class="ri-expand-diagonal-s-line"></i>
                                     </button>
                                 </div>
                             </div>
                             <div class="viewer" id="viewer">
-                                <button class="viewer__button viewer__button--close" type="button" id="viewer-close">
+                                <button class="viewer__button viewer__button--close" type="button" id="viewer-close" title="Cerrar visor">
                                     <i class="ri-close-line"></i>
                                 </button>
-                                <button class="viewer__button viewer__button--back" type="button" id="viewer-back">
+                                <button class="viewer__button viewer__button--back" type="button" id="viewer-back" title="Foto anterior">
                                     <i class="ri-arrow-left-long-line"></i>
                                 </button>
 
@@ -164,7 +164,7 @@
                                     </p>
                                 </div>
 
-                                <button class="viewer__button viewer__button--next" type="button" id="viewer-next">
+                                <button class="viewer__button viewer__button--next" type="button" id="viewer-next" title="Foto siguiente">
                                     <i class="ri-arrow-right-long-line"></i>
                                 </button>
                             </div>
@@ -187,7 +187,7 @@
                         <div class="descubre__content">
                             <span class="tag tag--dark">Gastronomía</span>
                             <h3 class="heading--sm">Sabores que cuentan historias</h3>
-                            <a href="#advice" class="link-arrow">Explorar <i class="ri-arrow-right-long-line"></i></a>
+                            <a href="#advice" class="link-arrow" title="Ver consejos para tu visita">Explorar <i class="ri-arrow-right-long-line"></i></a>
                         </div>
                     </div>
 
@@ -200,7 +200,7 @@
                         <div class="descubre__content">
                             <span class="tag tag--dark">Naturaleza</span>
                             <h3 class="heading--sm">Una biodiversidad extraordinaria</h3>
-                            <a href="#park" class="link-arrow">Explorar <i class="ri-arrow-right-long-line"></i></a>
+                            <a href="#park" class="link-arrow" title="Ver parques nacionales">Explorar <i class="ri-arrow-right-long-line"></i></a>
                         </div>
                     </div>
                 </div>
@@ -225,7 +225,7 @@
                             <h3 class="heading--sm">Volcán Poás</h3>
                             <p>Alajuela · Volcán y senderos</p>
                         </div>
-                        <a class="parks__link" href="explora.html#region">
+                        <a class="parks__link" href="explora.html#region" title="Ver la región de Volcán Poás">
                             <i class="ri-arrow-right-long-line"></i>
                         </a>
                     </li>
@@ -238,7 +238,7 @@
                             <h3 class="heading--sm">Corcovado</h3>
                             <p>Península de Osa · Bosque lluvioso</p>
                         </div>
-                        <a class="parks__link" href="explora.html#region">
+                        <a class="parks__link" href="explora.html#region" title="Ver la región de Corcovado">
                             <i class="ri-arrow-right-long-line"></i>
                         </a>
                     </li>
@@ -251,7 +251,7 @@
                             <h3 class="heading--sm">Cahuita</h3>
                             <p>Limón · Costa y arrecife</p>
                         </div>
-                        <a class="parks__link" href="explora.html#region">
+                        <a class="parks__link" href="explora.html#region" title="Ver la región de Cahuita">
                             <i class="ri-arrow-right-long-line"></i>
                         </a>
                     </li>
@@ -264,7 +264,7 @@
                             <h3 class="heading--sm">Irazú</h3>
                             <p>Cartago · Paisaje volcánico</p>
                         </div>
-                        <a class="parks__link" href="explora.html#region">
+                        <a class="parks__link" href="explora.html#region" title="Ver la región de Irazú">
                             <i class="ri-arrow-right-long-line"></i>
                         </a>
                     </li>
@@ -288,7 +288,7 @@
                             </span>
                             <h3 class="heading--sm">Apoyá negocios locales</h3>
                             <p>Elegí sodas, guías y comercios de las comunidades que visitás.</p>
-                            <a class="advices__link link-arrow" href="muevete.html#advice">Ver más <i
+                            <a class="advices__link link-arrow" href="muevete.html#advice" title="Ver más sobre negocios locales">Ver más <i
                                     class="ri-arrow-right-long-line"></i></a>
                         </div>
                     </li>
@@ -300,7 +300,7 @@
                             </span>
                             <h3 class="heading--sm">Respetá la vida silvestre</h3>
                             <p>Observá la fauna a distancia y nunca la alimentés ni la toqués.</p>
-                            <a class="advices__link link-arrow" href="muevete.html#advice">Ver más <i
+                            <a class="advices__link link-arrow" href="muevete.html#advice" title="Ver más sobre consejos de cuidado de vida silvestre">Ver más <i
                                     class="ri-arrow-right-long-line"></i></a>
                         </div>
                     </li>
@@ -311,7 +311,7 @@
                             </span>
                             <h3 class="heading--sm">Reducí tus residuos</h3>
                             <p>Llevá artículos reutilizables y dejá cada lugar como lo encontraste.</p>
-                            <a class="advices__link link-arrow" href="muevete.html#advice">Ver más <i
+                            <a class="advices__link link-arrow" href="muevete.html#advice" title="Ver más sobre consejos para cuidado del medio ambiente">Ver más <i
                                     class="ri-arrow-right-long-line"></i></a>
                         </div>
                     </li>
@@ -335,17 +335,17 @@
                 <div class="footer__column">
                     <h3 class="eyebrow">Explora</h3>
                     <ul class="footer__column-links">
-                        <li><a href="explora.html#destination">Destinos</a></li>
-                        <li><a href="descubre.html#park">Parques nacionales</a></li>
-                        <li><a href="descubre.html#culture">Gastronomía</a></li>
+                        <li><a href="explora.html#destination" title="Ver destinos recomendados">Destinos</a></li>
+                        <li><a href="descubre.html#park" title="Ver parques nacionales">Parques nacionales</a></li>
+                        <li><a href="descubre.html#culture" title="Ver gastronomía">Gastronomía</a></li>
                     </ul>
                 </div>
                 <div class="footer__column">
                     <h3 class="eyebrow">Planifica</h3>
                     <ul class="footer__column-links">
-                        <li><a href="planifica.html#itinerary">Crea tu itinerario</a></li>
-                        <li><a href="muevete.html#transport">Cómo moverse</a></li>
-                        <li><a href="muevete.html#advice">Consejos útiles</a></li>
+                        <li><a href="planifica.html#itinerary" title="Ver itinerarios">Crea tu itinerario</a></li>
+                        <li><a href="muevete.html#transport" title="Ver opciones de transporte">Cómo moverse</a></li>
+                        <li><a href="muevete.html#advice" title="Ver consejos de viaje">Consejos útiles</a></li>
                     </ul>
                 </div>
             </div>
