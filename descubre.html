@@ -6,8 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://cdn.jsdelivr.net">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
     <link rel="stylesheet" href="css/index.css">
     <script defer src="js/menu.js"></script>
     <script defer src="js/gallery.js"></script>
@@ -53,6 +51,21 @@
         <symbol id="icon-arrow-left-long-line" viewBox="0 0 24 24">
             <path
                 d="M22.0003 13.0001L22.0004 11.0002L5.82845 11.0002L9.77817 7.05044L8.36396 5.63623L2 12.0002L8.36396 18.3642L9.77817 16.9499L5.8284 13.0002L22.0003 13.0001Z" />
+        </symbol>
+        <symbol id="icon-expand-diagonal-s-line" viewBox="0 0 24 24">
+            <path d="M15.5858 7H12V5H19V12H17V8.41421L8.41421 17H12V19H5V12H7V15.5858L15.5858 7Z" />
+        </symbol>
+        <symbol id="icon-store-line" viewBox="0 0 24 24">
+            <path
+                d="M21 13.2422V20H22V22H2V20H3V13.2422C1.79401 12.435 1 11.0602 1 9.5C1 8.67286 1.22443 7.87621 1.63322 7.19746L4.3453 2.5C4.52393 2.1906 4.85406 2 5.21132 2H18.7887C19.1459 2 19.4761 2.1906 19.6547 2.5L22.3575 7.18172C22.7756 7.87621 23 8.67286 23 9.5C23 11.0602 22.206 12.435 21 13.2422ZM19 13.9725C18.8358 13.9907 18.669 14 18.5 14C17.2409 14 16.0789 13.478 15.25 12.6132C14.4211 13.478 13.2591 14 12 14C10.7409 14 9.5789 13.478 8.75 12.6132C7.9211 13.478 6.75911 14 5.5 14C5.331 14 5.16417 13.9907 5 13.9725V20H19V13.9725ZM5.78865 4L3.35598 8.21321C3.12409 8.59843 3 9.0389 3 9.5C3 10.8807 4.11929 12 5.5 12C6.53096 12 7.44467 11.3703 7.82179 10.4295C8.1574 9.59223 9.3426 9.59223 9.67821 10.4295C10.0553 11.3703 10.969 12 12 12C13.031 12 13.9447 11.3703 14.3218 10.4295C14.6574 9.59223 15.8426 9.59223 16.1782 10.4295C16.5553 11.3703 17.469 12 18.5 12C19.8807 12 21 10.8807 21 9.5C21 9.0389 20.8759 8.59843 20.6347 8.19746L18.2113 4H5.78865Z" />
+        </symbol>
+        <symbol id="icon-leaf-line" viewBox="0 0 24 24">
+            <path
+                d="M20.998 3V5C20.998 14.6274 15.6255 19 8.99805 19L5.24077 18.9999C5.0786 19.912 4.99805 20.907 4.99805 22H2.99805C2.99805 20.6373 3.11376 19.3997 3.34381 18.2682C3.1133 16.9741 2.99805 15.2176 2.99805 13C2.99805 7.47715 7.4752 3 12.998 3C14.998 3 16.998 4 20.998 3ZM12.998 5C8.57977 5 4.99805 8.58172 4.99805 13C4.99805 13.3624 5.00125 13.7111 5.00759 14.0459C6.26198 12.0684 8.09902 10.5048 10.5019 9.13176L11.4942 10.8682C8.6393 12.4996 6.74554 14.3535 5.77329 16.9998L8.99805 17C15.0132 17 18.8692 13.0269 18.9949 5.38766C17.6229 5.52113 16.3481 5.436 14.7754 5.20009C13.6243 5.02742 13.3988 5 12.998 5Z" />
+        </symbol>
+        <symbol id="icon-delete-bin-line" viewBox="0 0 24 24">
+            <path
+                d="M17 6H22V8H20V21C20 21.5523 19.5523 22 19 22H5C4.44772 22 4 21.5523 4 21V8H2V6H7V3C7 2.44772 7.44772 2 8 2H16C16.5523 2 17 2.44772 17 3V6ZM18 8H6V20H18V8ZM9 11H11V17H9V11ZM13 11H15V17H13V11ZM9 4V6H15V4H9Z" />
         </symbol>
     </svg>
 
@@ -147,7 +160,7 @@
                                             alt="Catarata del río Celeste con su agua turquesa">
                                     </picture>
                                     <button class="gallery__expand" type="button" title="Ampliar foto de Río Celeste">
-                                        <i class="ri-expand-diagonal-s-line"></i>
+                                        <svg class="icon"><use href="#icon-expand-diagonal-s-line"></use></svg>
                                     </button>
                                 </div>
                                 <div class="gallery__item">
@@ -158,7 +171,7 @@
                                             alt="Cataratas Nauyaca entre la vegetación">
                                     </picture>
                                     <button class="gallery__expand" type="button" title="Ampliar foto de Nauyaca">
-                                        <i class="ri-expand-diagonal-s-line"></i>
+                                        <svg class="icon"><use href="#icon-expand-diagonal-s-line"></use></svg>
                                     </button>
                                 </div>
                                 <div class="gallery__item">
@@ -169,18 +182,18 @@
                                             alt="Playa Conchal en Guanacaste, con arena clara de conchas y agua turquesa">
                                     </picture>
                                     <button class="gallery__expand" type="button" title="Ampliar foto de Playa Conchal">
-                                        <i class="ri-expand-diagonal-s-line"></i>
+                                        <svg class="icon"><use href="#icon-expand-diagonal-s-line"></use></svg>
                                     </button>
                                 </div>
                             </div>
                             <div class="viewer" id="viewer">
                                 <button class="viewer__button viewer__button--close" type="button" id="viewer-close"
                                     title="Cerrar visor">
-                                    <i class="ri-close-line"></i>
+                                    <svg class="icon"><use href="#icon-close-line"></use></svg>
                                 </button>
                                 <button class="viewer__button viewer__button--back" type="button" id="viewer-back"
                                     title="Foto anterior">
-                                    <i class="ri-arrow-left-long-line"></i>
+                                    <svg class="icon"><use href="#icon-arrow-left-long-line"></use></svg>
                                 </button>
 
                                 <div class="viewer__content">
@@ -313,7 +326,7 @@
                     <li class="advices__card">
                         <div class="advices__content">
                             <span class="advices__icon advices__icon--yellow">
-                                <i class="ri-store-2-line"></i>
+                                <svg class="icon"><use href="#icon-store-line"></use></svg>
                             </span>
                             <h3 class="heading--sm">Apoyá negocios locales</h3>
                             <p>Elegí sodas, guías y comercios de las comunidades que visitás.</p>
@@ -325,7 +338,7 @@
                     <li class="advices__card">
                         <div class="advices__content">
                             <span class="advices__icon advices__icon--pink">
-                                <i class="ri-leaf-line"></i>
+                                <svg class="icon"><use href="#icon-leaf-line"></use></svg>
                             </span>
                             <h3 class="heading--sm">Respetá la vida silvestre</h3>
                             <p>Observá la fauna a distancia y nunca la alimentés ni la toqués.</p>
@@ -336,7 +349,7 @@
                     <li class="advices__card">
                         <div class="advices__content">
                             <span class="advices__icon advices__icon--mint">
-                                <i class="ri-delete-bin-line"></i>
+                                <svg class="icon"><use href="#icon-delete-bin-line"></use></svg>
                             </span>
                             <h3 class="heading--sm">Reducí tus residuos</h3>
                             <p>Llevá artículos reutilizables y dejá cada lugar como lo encontraste.</p>

@@ -1546,7 +1546,7 @@ button {
    align-items: center;
    border-radius: 50%;
 
-   & i{
+   & svg{
       color: var(--color-green);
    }
  
