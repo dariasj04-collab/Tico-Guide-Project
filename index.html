@@ -39,6 +39,23 @@
 
 <body>
 
+    <svg class="sprite">
+        <symbol id="icon-menu-line" viewBox="0 0 24 24">
+            <path d="M3 4H21V6H3V4ZM3 11H21V13H3V11ZM3 18H21V20H3V18Z" />
+        </symbol>
+        <symbol id="icon-close-line" viewBox="0 0 24 24">
+            <path
+                d="M11.9997 10.5865L16.9495 5.63672L18.3637 7.05093L13.4139 12.0007L18.3637 16.9504L16.9495 18.3646L11.9997 13.4149L7.04996 18.3646L5.63574 16.9504L10.5855 12.0007L5.63574 7.05093L7.04996 5.63672L11.9997 10.5865Z" />
+        </symbol>
+        <symbol id="icon-arrow-right-long-line" viewBox="0 0 24 24">
+            <path
+                d="M1.99974 13.0001L1.9996 11.0002L18.1715 11.0002L14.2218 7.05044L15.636 5.63623L22 12.0002L15.636 18.3642L14.2218 16.9499L18.1716 13.0002L1.99974 13.0001Z" />
+        </symbol>
+        <symbol id="icon-arrow-left-long-line" viewBox="0 0 24 24">
+            <path
+                d="M22.0003 13.0001L22.0004 11.0002L5.82845 11.0002L9.77817 7.05044L8.36396 5.63623L2 12.0002L8.36396 18.3642L9.77817 16.9499L5.8284 13.0002L22.0003 13.0001Z" />
+        </symbol>
+    </svg>
 
     <!---------------- Header ------------------>
 
@@ -60,11 +77,10 @@
                     <li><a class="header__nav-menu" href="muevete.html" title="Ir a Muévete">Muévete</a></li>
                     <li><a class="header__nav-menu" href="descubre.html" title="Ir a Descubre">Descubre</a></li>
                 </ul>
-                <button class="header__burger" type="button" id="trigger-menu" title="Abrir menú"><i
-                        class="ri-menu-line"></i></button>
+                <button class="header__burger" type="button" id="trigger-menu" title="Abrir menú"><svg class="icon"><use href="#icon-menu-line"></use></svg></button>
                 <div class="popup-menu" id="popup-menu">
-                    <button class="popup-menu__close" type="button" id="close-menu" title="Cerrar menú"><i
-                            class="ri-close-line"></i></button>
+                    <button class="popup-menu__close" type="button" id="close-menu" title="Cerrar menú"><svg
+                            class="icon"><use href="#icon-close-line"></use></svg></button>
                     <ul class="popup-menu__nav anim-appear">
                         <li><a class="header__nav-menu heading--lg header__nav-menu--active" href="index.html"
                                 title="Ir a Inicio">Inicio</a></li>
@@ -94,9 +110,9 @@
                     <p>Destinos, rutas y consejos contados por quienes vivimos aquí.</p>
                     <div class="hero__links">
                         <a class="btn btn--light" href="explora.html#destination" title="Explorar destinos">Explorar
-                            destinos <i class="ri-arrow-right-long-line"></i></a>
+                            destinos <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg></a>
                         <a class="btn btn--outline" href="planifica.html#itinerary"
-                            title="Planificar mi viaje">Planificar mi viaje <i class="ri-arrow-right-long-line"></i></a>
+                            title="Planificar mi viaje">Planificar mi viaje <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg></a>
                     </div>
                 </div>
             </div>
@@ -134,8 +150,7 @@
                             <option value="14 días">14 días</option>
                         </select>
                     </div>
-                    <button class="btn btn--green" type="submit" title="Buscar itinerarios">Buscar<i
-                            class="ri-arrow-right-long-line"></i></button>
+                    <button class="btn btn--green" type="submit" title="Buscar itinerarios">Buscar<svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg></button>
                 </form>
             </div>
         </section>
@@ -162,7 +177,7 @@
                             <h3>Monteverde</h3>
                             <p>Bosque nuboso · 2–3 días</p>
                             <a class="link-arrow" href="explora.html#destination" title="Ver Monteverde">Ver guía del
-                                destino <i class="ri-arrow-right-long-line"></i></a>
+                                destino <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg></a>
                         </div>
                     </li>
 
@@ -178,7 +193,7 @@
                             <h3>Puerto Viejo</h3>
                             <p>Caribe y cultura · 3–4 días</p>
                             <a class="link-arrow" href="explora.html#destination" title="Ver Puerto Viejo">Ver guía del
-                                destino <i class="ri-arrow-right-long-line"></i></a>
+                                destino <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg></a>
                         </div>
                     </li>
 
@@ -194,13 +209,13 @@
                             <h3>La Fortuna</h3>
                             <p>Volcán y termales · 2–3 días</p>
                             <a class="link-arrow" href="explora.html#destination" title="Ver La Fortuna en Explora">Ver
-                                guía del destino <i class="ri-arrow-right-long-line"></i></a>
+                                guía del destino <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg></a>
                         </div>
                     </li>
                 </ul>
                 <a class="btn btn--outline destinations__more" href="explora.html#destination"
                     title="Ver todos los destinos">
-                    Ver todos los destinos <i class="ri-arrow-right-long-line"></i>
+                    Ver todos los destinos <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg>
                 </a>
             </div>
         </section>
@@ -224,11 +239,11 @@
                     </div>
                     <div class="route__controls">
                         <button id="back-button" class="route__arrow" type="button" title="Foto anterior">
-                            <i class="ri-arrow-left-long-line"></i>
+                            <svg class="icon"><use href="#icon-arrow-left-long-line"></use></svg>
                         </button>
                         <span id="route-counter" class="route__counter">01 / 03</span>
                         <button id="next-button" class="route__arrow" type="button" title="Foto siguiente">
-                            <i class="ri-arrow-right-long-line"></i>
+                            <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg>
                         </button>
                     </div>
                 </div>
@@ -263,7 +278,7 @@
                     </ol>
 
                     <a href="planifica.html#itinerary" class="btn btn--light" title="Crear itinerario">
-                        Crear itinerario <i class="ri-arrow-right-long-line"></i>
+                        Crear itinerario <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg>
                     </a>
                 </div>
 

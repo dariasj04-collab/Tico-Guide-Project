@@ -286,6 +286,19 @@ button {
    }
 }
 
+/* Icons */
+.sprite {
+   display: none;
+}
+
+.icon {
+   width: 1em;
+   height: 1em;
+   fill: currentColor;
+   flex-shrink: 0;
+   vertical-align: middle;
+}
+
 /* Shape Background */
 
 .shape {
@@ -1639,3 +1652,4 @@ button {
    top: 50%;
    transform: translateY(-50%);
 }
+

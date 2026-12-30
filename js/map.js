@@ -121,7 +121,7 @@ function showRegion() {
                 <p class="eyebrow">Lo que la distingue</p>
                 <p>${region.highlight}</p>
             </div>
-            <a href="#destination" class="link-arrow" title="Ver destinos recomendados">Explorar la región <i class="ri-arrow-right-long-line"></i></a>
+            <a href="#destination" class="link-arrow" title="Ver destinos recomendados">Explorar la región <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg></a>
         </div>
     `
 
