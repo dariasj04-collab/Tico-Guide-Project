@@ -4,6 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
     <link rel="stylesheet" href="css/index.css">
     <script defer src="js/menu.js"></script>
@@ -50,22 +53,28 @@
             <nav>
                 <ul class="header__nav">
                     <li><a class="header__nav-menu" href="index.html" title="Ir a Inicio">Inicio</a></li>
-                    <li><a class="header__nav-menu header__nav-menu--active" href="explora.html" title="Ir a Explora">Explora</a></li>
+                    <li><a class="header__nav-menu header__nav-menu--active" href="explora.html"
+                            title="Ir a Explora">Explora</a></li>
                     <li><a class="header__nav-menu" href="planifica.html" title="Ir a Planifica">Planifica</a></li>
                     <li><a class="header__nav-menu" href="muevete.html" title="Ir a Muévete">Muévete</a></li>
                     <li><a class="header__nav-menu" href="descubre.html" title="Ir a Descubre">Descubre</a></li>
                 </ul>
-                <button class="header__burger" type="button" id="trigger-menu" title="Abrir menú"><i class="ri-menu-line"></i></button>
+                <button class="header__burger" type="button" id="trigger-menu" title="Abrir menú"><i
+                        class="ri-menu-line"></i></button>
                 <div class="popup-menu" id="popup-menu">
                     <button class="popup-menu__close" type="button" id="close-menu" title="Cerrar menú"><i
                             class="ri-close-line"></i></button>
                     <ul class="popup-menu__nav anim-appear">
-                        <li><a class="header__nav-menu heading--lg" href="index.html" title="Ir a Inicio">Inicio</a></li>
-                        <li><a class="header__nav-menu heading--lg header__nav-menu--active"
-                                href="explora.html" title="Ir a Explora">Explora</a></li>
-                        <li><a class="header__nav-menu heading--lg" href="planifica.html" title="Ir a Planifica">Planifica</a></li>
-                        <li><a class="header__nav-menu heading--lg" href="muevete.html" title="Ir a Muévete">Muévete</a></li>
-                        <li><a class="header__nav-menu heading--lg" href="descubre.html" title="Ir a Descubre">Descubre</a></li>
+                        <li><a class="header__nav-menu heading--lg" href="index.html" title="Ir a Inicio">Inicio</a>
+                        </li>
+                        <li><a class="header__nav-menu heading--lg header__nav-menu--active" href="explora.html"
+                                title="Ir a Explora">Explora</a></li>
+                        <li><a class="header__nav-menu heading--lg" href="planifica.html"
+                                title="Ir a Planifica">Planifica</a></li>
+                        <li><a class="header__nav-menu heading--lg" href="muevete.html" title="Ir a Muévete">Muévete</a>
+                        </li>
+                        <li><a class="header__nav-menu heading--lg" href="descubre.html"
+                                title="Ir a Descubre">Descubre</a></li>
                     </ul>
                 </div>
 
@@ -132,9 +141,12 @@
                             <div class="regions__map">
                                 <img loading="lazy" class="regions__content-img" src="media/mapa-costa-rica-liso.svg"
                                     alt="Mapa de Costa Rica con las seis regiones turísticas">
-                                <button class="marker marker--active marker--valle" type="button" title="Ver Valle Central">1</button>
-                                <button class="marker marker--guanacaste" type="button" title="Ver Pacífico Norte">2</button>
-                                <button class="marker marker--puntarenas" type="button" title="Ver Pacífico Central">3</button>
+                                <button class="marker marker--active marker--valle" type="button"
+                                    title="Ver Valle Central">1</button>
+                                <button class="marker marker--guanacaste" type="button"
+                                    title="Ver Pacífico Norte">2</button>
+                                <button class="marker marker--puntarenas" type="button"
+                                    title="Ver Pacífico Central">3</button>
                                 <button class="marker marker--osa" type="button" title="Ver Pacífico Sur">4</button>
                                 <button class="marker marker--limon" type="button" title="Ver Caribe">5</button>
                                 <button class="marker marker--arenal" type="button" title="Ver Zona Norte">6</button>
@@ -164,14 +176,15 @@
                         <picture>
                             <source srcset="media/monteverde.avif" type="image/avif">
                             <source srcset="media/monteverde.webp" type="image/webp">
-                            <img loading="lazy" src="media/monteverde.jpg" alt="Bosque nuboso de Monteverde cubierto de neblina">
+                            <img loading="lazy" src="media/monteverde.jpg"
+                                alt="Bosque nuboso de Monteverde cubierto de neblina">
                         </picture>
                         <div class="destinations__content">
                             <span class="tag tag--mint">Puntarenas</span>
                             <h3>Monteverde</h3>
                             <p>Bosque nuboso · 2–3 días</p>
-                            <a class="link-arrow" href="muevete.html#route" title="Ver cómo llegar a Monteverde">Ver guía del destino <i
-                                    class="ri-arrow-right-long-line"></i></a>
+                            <a class="link-arrow" href="muevete.html#route" title="Ver cómo llegar a Monteverde">Ver
+                                guía del destino <i class="ri-arrow-right-long-line"></i></a>
                         </div>
                     </li>
                     <li class="destinations__card">
@@ -185,8 +198,8 @@
                             <span class="tag tag--pink">Limón</span>
                             <h3>Puerto Viejo</h3>
                             <p>Caribe y cultura · 3–4 días</p>
-                            <a class="link-arrow" href="muevete.html#route" title="Ver cómo llegar a Puerto Viejo">Ver guía del destino <i
-                                    class="ri-arrow-right-long-line"></i></a>
+                            <a class="link-arrow" href="muevete.html#route" title="Ver cómo llegar a Puerto Viejo">Ver
+                                guía del destino <i class="ri-arrow-right-long-line"></i></a>
                         </div>
                     </li>
                     <li class="destinations__card">
@@ -200,8 +213,8 @@
                             <span class="tag tag--yellow">Alajuela</span>
                             <h3>La Fortuna</h3>
                             <p>Volcán y termales · 2–3 días</p>
-                            <a class="link-arrow" href="muevete.html#route" title="Ver cómo llegar a La Fortuna">Ver guía del destino <i
-                                    class="ri-arrow-right-long-line"></i></a>
+                            <a class="link-arrow" href="muevete.html#route" title="Ver cómo llegar a La Fortuna">Ver
+                                guía del destino <i class="ri-arrow-right-long-line"></i></a>
                         </div>
                     </li>
                 </ul>
@@ -217,8 +230,8 @@
                             <span class="tag tag--mint">Puntarenas</span>
                             <h3>Manuel Antonio</h3>
                             <p>Parque y playa · 2 días</p>
-                            <a class="link-arrow" href="muevete.html#route" title="Ver cómo llegar a Manuel Antonio">Ver guía del destino <i
-                                    class="ri-arrow-right-long-line"></i></a>
+                            <a class="link-arrow" href="muevete.html#route" title="Ver cómo llegar a Manuel Antonio">Ver
+                                guía del destino <i class="ri-arrow-right-long-line"></i></a>
                         </div>
                     </li>
                     <li class="destinations__card">
@@ -232,8 +245,8 @@
                             <span class="tag tag--pink">Limón</span>
                             <h3>Tortuguero</h3>
                             <p>Canales y fauna · 2–3 días</p>
-                            <a class="link-arrow" href="muevete.html#route" title="Ver cómo llegar a Tortuguero">Ver guía del destino <i
-                                    class="ri-arrow-right-long-line"></i></a>
+                            <a class="link-arrow" href="muevete.html#route" title="Ver cómo llegar a Tortuguero">Ver
+                                guía del destino <i class="ri-arrow-right-long-line"></i></a>
                         </div>
                     </li>
 
@@ -248,7 +261,8 @@
                             <span class="tag tag--yellow">Guanacaste</span>
                             <h3>Rincón de la Vieja</h3>
                             <p>Volcán y aventura · 2 días</p>
-                            <a class="link-arrow" href="muevete.html#route" title="Ver cómo llegar a Rincón de la Vieja">Ver guía del destino <i
+                            <a class="link-arrow" href="muevete.html#route"
+                                title="Ver cómo llegar a Rincón de la Vieja">Ver guía del destino <i
                                     class="ri-arrow-right-long-line"></i></a>
                         </div>
                     </li>
