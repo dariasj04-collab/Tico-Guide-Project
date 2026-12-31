@@ -36,6 +36,7 @@ function showImage() {
     let photo = photos[index]
     VIEWER_IMAGE.innerHTML = `
        <picture>
+            <source media="(max-width: 820px)" srcset="${photo.image}-movil.webp" type="image/webp">
             <source srcset="${photo.image}.avif" type="image/avif">
             <source srcset="${photo.image}.webp" type="image/webp">
             <img loading="lazy" src="${photo.image}.jpg" alt="${photo.name}">

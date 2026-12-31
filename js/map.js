@@ -110,6 +110,7 @@ function showRegion() {
 
     REGION_CARD.innerHTML = `
         <picture>
+            <source media="(max-width: 820px)" srcset="${region.image}-movil.webp" type="image/webp">
             <source srcset="${region.image}.avif" type="image/avif">
             <source srcset="${region.image}.webp" type="image/webp">
             <img loading="lazy" src="${region.image}.jpg" alt="${region.alt}">

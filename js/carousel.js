@@ -27,6 +27,7 @@ function showImage() {
     /* Shows the photo with its three formats */
     ROUTE_SLIDE.innerHTML = `
         <picture>
+            <source media="(max-width: 820px)" srcset="${image}-movil.webp" type="image/webp">
             <source srcset="${image}.avif" type="image/avif">
             <source srcset="${image}.webp" type="image/webp">
             <img loading="lazy" class="route__img shape__img" src="${image}.jpg" alt="Fotos de viajes por Costa Rica">
