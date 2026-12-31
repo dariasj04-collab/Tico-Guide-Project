@@ -2,7 +2,7 @@
 
 [English version](#english)
 
-# Tico Guide · Maquetación (PEC 4) e interacción con JavaScript (PEC 5)
+# Tico Guide · Proyecto final
 
 Guía turística de Costa Rica contada por un tico: destinos, rutas y consejos para viajar por el país como un local. Maquetación hecha a mano con **HTML semántico + CSS**, a partir del diseño de Figma de la PEC 3.
 
@@ -80,7 +80,7 @@ Todas las medidas, colores y fuentes salen de las variables del `:root` (colores
 - Algunas fotos se cambiaron por otras más acordes al contenido de cada sección (Planifica, Muévete, Explora y la galería de Descubre).
 - Las imágenes se optimizaron (máximo 2000px y menos de 900 KB) y se sirven en `.avif`, `.webp` y `.jpg`.
 
-## Interacciones con JavaScript (PEC 5)
+## Interacciones con JavaScript
 
 Todo el JavaScript está en archivos externos dentro de `js/`, y cada página carga solo los que necesita. Los eventos se agregan con `addEventListener` (sin `onclick` en el HTML).
 
@@ -105,13 +105,13 @@ flowchart LR
     Cambiar --> Mostrar
 ```
 
-## Bloques de la PEC 4 terminados
+## Mejoras del proyecto final
 
-Los bloques que en la PEC 4 quedaron marcados como pendientes ya tienen su HTML, sus estilos y su JavaScript:
-
-- **Slider "Diseñá tu ruta"** (Inicio): cambio automático, flechas, contador y paso activo.
-- **Panel de regiones** (Explora): las 6 regiones con su contenido, cambio automático, selección desde la lista y desde el mapa, y puntos del mapa con animación.
-- **Galería** (Descubre): visor a pantalla completa con flechas, contador y nombre de la foto.
+- **Iconos:** pasaron de la librería Remixicon a `symbol` y `<use>`.
+- **Imágenes:** cada `<picture>` carga una foto más pequeña en móvil con `media`, y las que no salen en la primera pantalla usan `loading="lazy"`.
+- **Accesibilidad:** `title` en enlaces y botones, `alt` en todas las imágenes, y estados hover y active.
+- **JavaScript:** los clics usan funciones con nombre.
+- **Lighthouse (Inicio publicado):** 98 en rendimiento en móvil y 100 en computadora; 100 en accesibilidad, buenas prácticas y SEO.
 
 ## Cómo trabajar
 
@@ -123,11 +123,13 @@ Los bloques que en la PEC 4 quedaron marcados como pendientes ya tienen su HTML,
 
 Usé Claude (IA) para resolver dudas de JavaScript en el mapa, el slider y la galería, sobre todo con lo que no vimos en clase y para conectar las partes del código. También me ayudó a redactar el README a partir de mis explicaciones, a traducirlo al inglés. El menú está hecho a partir del ejemplo de clase.
 
+En el proyecto final también me ayudó a revisar la web con la rúbrica, a generar las fotos para móvil, a ordenar, corregir la memoria.
+
 ---
 
 <a id="english"></a>
 
-# Tico Guide · Layout (PEC 4) and JavaScript interaction (PEC 5)
+# Tico Guide · Final project
 
 [Versión en español](#español)
 
@@ -207,7 +209,7 @@ All sizes, colors and fonts come from the `:root` variables (colors, `--size-*`,
 - Some photos were replaced with others that fit the content of each section better (Planifica, Muévete, Explora and the Descubre gallery).
 - Images were optimized (2000px max and under 900 KB) and served as `.avif`, `.webp` and `.jpg`.
 
-## JavaScript interactions (PEC 5)
+## JavaScript interactions
 
 All the JavaScript is in external files inside `js/`, and each page loads only the files it needs. Events are added with `addEventListener` (no `onclick` in the HTML).
 
@@ -232,13 +234,13 @@ flowchart LR
     Change --> Show
 ```
 
-## PEC 4 blocks finished
+## Final project improvements
 
-The blocks that were marked as pending in PEC 4 now have their HTML, styles and JavaScript:
-
-- **"Diseñá tu ruta" slider** (Inicio): automatic change, arrows, counter and active step.
-- **Regions panel** (Explora): the 6 regions with their content, automatic change, selection from the list and from the map, and animated map markers.
-- **Gallery** (Descubre): full screen viewer with arrows, counter and photo name.
+- **Icons:** moved from the Remixicon library to `symbol` and `<use>`.
+- **Images:** each `<picture>` loads a smaller photo on mobile with `media`, and images below the first screen use `loading="lazy"`.
+- **Accessibility:** `title` on links and buttons, `alt` on all images, and hover and active states.
+- **JavaScript:** clicks use named functions.
+- **Lighthouse (published home page):** 98 performance on mobile and 100 on desktop; 100 in accessibility, best practices and SEO.
 
 ## How to work on the project
 
@@ -249,3 +251,5 @@ The blocks that were marked as pending in PEC 4 now have their HTML, styles and 
 ## AI use
 
 I used Claude (AI) to solve JavaScript doubts in the map, the slider and the gallery, mostly with things we didn't see in class and to connect the parts of the code. It also helped me write the README from my explanations, translate it into English. The menu is based on the class example.
+
+In the final project it also helped me review the site against the rubric, generate the mobile photos, and organize, correct the project report.
