@@ -112,10 +112,7 @@
 /* Animation */
 
 .anim-appear {
-   animation-name: appear;
-   animation-duration: 300ms;
-   animation-fill-mode: forwards;
-   animation-timing-function: linear;
+   animation: appear 300ms linear forwards;
    animation-timeline: view(block 90% 0%);
 }
 
@@ -690,12 +687,21 @@ button {
       border-radius: var(--radius-card);
       font: var(--font-p);
       color: var(--color-green);
-
       appearance: none;
       background-image: url(../media/flecha-select.svg);
       background-repeat: no-repeat;
       background-position: right var(--size-sm) center;
       background-size: 1rem;
+      cursor: pointer;
+      transition: opacity .3s;
+
+      &:hover {
+         opacity: 80%;
+      }
+
+      &:active {
+         opacity: 60%;
+      }
 
       &:focus {
          outline: none;
@@ -1138,10 +1144,7 @@ button {
    background-color: var(--color-pink);
    width: 2.25rem;
    height: 2.25rem;
-   animation-name: mark-pulse;
-   animation-duration: 1.6s;
-   animation-timing-function: ease-out;
-   animation-iteration-count: infinite;
+   animation: mark-pulse 1.6s ease-out infinite;
 }
 
 .regions__cards {
