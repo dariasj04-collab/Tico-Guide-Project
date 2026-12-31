@@ -515,9 +515,8 @@ button {
 
 .hero__background {
    min-height: 26.25rem;
-   padding: var(--size-xl) var(--size-sm);
+   padding: var(--size-xl) var(--size-sm) 5rem;
    color: var(--color-light);
-   padding-bottom: 5rem;
    display: flex;
    flex-direction: column;
    justify-content: center;
@@ -551,16 +550,16 @@ button {
    background-repeat: no-repeat;
    background-size: cover;
 
+   @media (max-width: 820px) {
+   background-image: var(--color-hero-overlay), url("../media/hero-muevete-movil.webp");
+   }
+
    & h1 {
       max-width: 27.5rem;
    }
 
    & p {
       max-width: 23.75rem;
-   }
-
-   @media (max-width: 820px) {
-   background-image: var(--color-hero-overlay), url("../media/hero-muevete-movil.webp");
    }
 }
 
@@ -624,11 +623,14 @@ button {
    background-color: var(--color-surface);
    border-radius: var(--radius-card);
    box-shadow: var(--shadow);
-
    display: flex;
    align-items: center;
    gap: var(--size-lg);
    flex-wrap: wrap;
+
+   @media (max-width: 1000px) {
+   margin: -4rem var(--size-sm) 0;
+   }
 
    & h2 {
       max-width: 10rem;

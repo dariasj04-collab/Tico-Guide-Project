@@ -56,24 +56,33 @@ EXPAND_BUTTONS.forEach((button, i) => {
 })
 
 /* Moves to the next photo with the right arrow (back to the first one at the end) */
-VIEWER_NEXT.addEventListener('click', () => {
+
+function nextPhoto() {
     index++
     if (index >= photos.length) {
         index = 0
     }
     showImage()
-})
+}
 
 /* Moves to the previous photo with the left arrow (to the last one at the start) */
-VIEWER_BACK.addEventListener('click', () => {
+
+function backPhoto() {
     index--
     if (index < 0) {
         index = photos.length - 1
     }
     showImage()
-})
+}
 
 /* Closes the viewer when the close icon is clicked */
-VIEWER_CLOSE.addEventListener('click', () => {
+
+function closeViewer() {
     VIEWER.classList.remove('viewer--active')
-})
+}
+
+VIEWER_NEXT.addEventListener('click', nextPhoto)
+VIEWER_BACK.addEventListener('click', backPhoto)
+VIEWER_CLOSE.addEventListener('click', closeViewer)
+
+

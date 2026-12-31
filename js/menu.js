@@ -4,12 +4,14 @@ const POPUP_MENU = document.getElementById('popup-menu')
 const CLOSE_MENU = document.getElementById('close-menu')
 
 /* Clicking the hamburger icon button adds the active class, which shows the popup menu */
-TRIGGER_MENU.addEventListener('click', () => {
+function openMenu() {
     POPUP_MENU.classList.add('popup-menu--active')
-})
+}
 
 /* Clicking the close icon button removes the active class, which hides the popup menu */
-CLOSE_MENU.addEventListener('click', () => {
+function closeMenu() {
     POPUP_MENU.classList.remove('popup-menu--active')
-})
+}
 
+TRIGGER_MENU.addEventListener('click', openMenu)
+CLOSE_MENU.addEventListener('click', closeMenu)

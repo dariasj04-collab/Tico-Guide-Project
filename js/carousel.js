@@ -84,17 +84,20 @@ function stopInterval() {
 /* Lets the user change the photo by clicking the arrows and restarts the timer,
    so the photo doesn't change twice in a row */
 /* Each arrow has only one click listener. I had two on the next button and it skipped two photos. Claude (AI) helped me find it by checking the prototype and my code */
-NEXT_BUTTON.addEventListener('click', () => {
+ function handleNext() {
     nextImage()
     stopInterval()
     startInterval()
-})
+ }
 
-BACK_BUTTON.addEventListener('click', () => {
+function handleBack() {
     backImage()
     stopInterval()
     startInterval()
-})
+}
+
+NEXT_BUTTON.addEventListener('click', handleNext)
+BACK_BUTTON.addEventListener('click', handleBack)
 
 /* Starts the automatic photo change when the page loads */
 startInterval()
