@@ -1020,7 +1020,7 @@ button {
    align-items: center;
    gap: var(--size-sm);
    transition: opacity .3s;
-   
+
    &:hover {
       opacity: 80%;
    }
