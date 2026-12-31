@@ -1,3 +1,12 @@
+<!-- MUEVETE PAGE
+     1. Icons (symbol)
+     2. Header and mobile menu
+     3. Hero
+     4. Transport options
+     5. Routes between destinations
+     6. Travel advices
+     7. Footer -->
+
 <!DOCTYPE html>
 <html lang="es">
 
@@ -85,9 +94,14 @@
                             title="Ir a Muévete">Muévete</a></li>
                     <li><a class="header__nav-menu" href="descubre.html" title="Ir a Descubre">Descubre</a></li>
                 </ul>
-                <button class="header__burger" type="button" id="trigger-menu" title="Abrir menú"><svg class="icon"><use href="#icon-menu-line"></use></svg></button>
+                <button class="header__burger" type="button" id="trigger-menu" title="Abrir menú"><svg class="icon">
+                        <use href="#icon-menu-line"></use>
+                    </svg></button>
                 <div class="popup-menu" id="popup-menu">
-                    <button class="popup-menu__close" type="button" id="close-menu" title="Cerrar menú"><svg class="icon"><use href="#icon-close-line"></use></svg></button>
+                    <button class="popup-menu__close" type="button" id="close-menu" title="Cerrar menú"><svg
+                            class="icon">
+                            <use href="#icon-close-line"></use>
+                        </svg></button>
                     <ul class="popup-menu__nav anim-appear">
                         <li><a class="header__nav-menu heading--lg" href="index.html" title="Ir a Inicio">Inicio</a>
                         </li>
@@ -132,7 +146,9 @@
                 <ul class="destinations__grid">
                     <li class="destinations__card destinations__card--pink">
                         <div class="destinations__content destinations__content--large">
-                            <span class="transport__icon"><svg class="icon"><use href="#icon-bus-fill"></use></svg></span>
+                            <span class="transport__icon"><svg class="icon">
+                                    <use href="#icon-bus-fill"></use>
+                                </svg></span>
                             <span class="tag tag--dark">Terrestre</span>
                             <h3>Autobús</h3>
                             <p>Una alternativa económica para desplazarse entre distintas localidades del país.</p>
@@ -151,14 +167,18 @@
                                 </div>
                             </div>
                             <a href="#route" class="link-arrow" title="Ver trayectos en autobús">
-                                Ver detalles <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg>
+                                Ver detalles <svg class="icon">
+                                    <use href="#icon-arrow-right-long-line"></use>
+                                </svg>
                             </a>
                         </div>
                     </li>
 
                     <li class="destinations__card destinations__card--yellow">
                         <div class="destinations__content destinations__content--large">
-                            <span class="transport__icon"><svg class="icon"><use href="#icon-roadster-fill"></use></svg></span>
+                            <span class="transport__icon"><svg class="icon">
+                                    <use href="#icon-roadster-fill"></use>
+                                </svg></span>
                             <span class="tag tag--dark">Terrestre</span>
                             <h3>Vehículo de alquiler</h3>
                             <p>Ofrece flexibilidad para explorar diferentes zonas y adaptar la ruta a tu ritmo.</p>
@@ -177,13 +197,17 @@
                                 </div>
                             </div>
                             <a href="#route" class="link-arrow" title="Ver trayectos en Vehículo de alquiler">
-                                Ver detalles <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg>
+                                Ver detalles <svg class="icon">
+                                    <use href="#icon-arrow-right-long-line"></use>
+                                </svg>
                             </a>
                         </div>
                     </li>
                     <li class="destinations__card destinations__card--mint">
                         <div class="destinations__content destinations__content--large">
-                            <span class="transport__icon"><svg class="icon"><use href="#icon-ship-fill"></use></svg></span>
+                            <span class="transport__icon"><svg class="icon">
+                                    <use href="#icon-ship-fill"></use>
+                                </svg></span>
                             <span class="tag tag--dark">Marítimo</span>
                             <h3>Ferry</h3>
                             <p>Conecta determinadas localidades y zonas costeras donde el mar forma parte del recorrido.
@@ -203,13 +227,17 @@
                                 </div>
                             </div>
                             <a href="#route" class="link-arrow" title="Ver trayectos en Ferry">
-                                Ver detalles <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg>
+                                Ver detalles <svg class="icon">
+                                    <use href="#icon-arrow-right-long-line"></use>
+                                </svg>
                             </a>
                         </div>
                     </li>
                     <li class="destinations__card destinations__card--pink">
                         <div class="destinations__content destinations__content--large">
-                            <span class="transport__icon"><svg class="icon"><use href="#icon-plane-line"></use></svg></span>
+                            <span class="transport__icon"><svg class="icon">
+                                    <use href="#icon-plane-line"></use>
+                                </svg></span>
                             <span class="tag tag--dark">Aéreo</span>
                             <h3>Vuelos internos</h3>
                             <p>Una alternativa rápida para reducir tiempos en algunos desplazamientos dentro del país.
@@ -229,7 +257,9 @@
                                 </div>
                             </div>
                             <a href="#route" class="link-arrow" title="Ver trayectos en Vuelos internos">
-                                Ver detalles <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg>
+                                Ver detalles <svg class="icon">
+                                    <use href="#icon-arrow-right-long-line"></use>
+                                </svg>
                             </a>
                         </div>
 
@@ -250,7 +280,8 @@
                 <ul class="destinations__grid">
                     <li class="destinations__card">
                         <picture>
-                            <source media="(max-width: 820px)" srcset="media/arenal-laguna-movil.webp" type="image/webp">
+                            <source media="(max-width: 820px)" srcset="media/arenal-laguna-movil.webp"
+                                type="image/webp">
                             <source srcset="media/arenal-laguna.avif" type="image/avif">
                             <source srcset="media/arenal-laguna.webp" type="image/webp">
                             <img loading="lazy" src="media/arenal-laguna.jpg"
@@ -258,7 +289,9 @@
                         </picture>
                         <div class="destinations__content">
                             <h3 class="heading--sm">
-                                <span>San José <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg></span>
+                                <span>San José <svg class="icon">
+                                        <use href="#icon-arrow-right-long-line"></use>
+                                    </svg></span>
                                 <span>La Fortuna</span>
                             </h3>
                             <p class="eyebrow">Duración aproximada · 3–4 horas</p>
@@ -270,13 +303,16 @@
                             </div>
                             <a href="planifica.html#itinerary" class="link-arrow"
                                 title="Ver itinerarios para La Fortuna">
-                                Ver itinerario <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg>
+                                Ver itinerario <svg class="icon">
+                                    <use href="#icon-arrow-right-long-line"></use>
+                                </svg>
                             </a>
                         </div>
                     </li>
                     <li class="destinations__card">
                         <picture>
-                            <source media="(max-width: 820px)" srcset="media/manuel-antonio-movil.webp" type="image/webp">
+                            <source media="(max-width: 820px)" srcset="media/manuel-antonio-movil.webp"
+                                type="image/webp">
                             <source srcset="media/manuel-antonio.avif" type="image/avif">
                             <source srcset="media/manuel-antonio.webp" type="image/webp">
                             <img loading="lazy" src="media/manuel-antonio.jpg"
@@ -284,7 +320,9 @@
                         </picture>
                         <div class="destinations__content">
                             <h3 class="heading--sm">
-                                <span>San José <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg></span>
+                                <span>San José <svg class="icon">
+                                        <use href="#icon-arrow-right-long-line"></use>
+                                    </svg></span>
                                 <span>Manuel Antonio</span>
                             </h3>
                             <p class="eyebrow">Duración aproximada · 3–4 horas</p>
@@ -296,13 +334,16 @@
                             </div>
                             <a href="planifica.html#itinerary" class="link-arrow"
                                 title="Ver itinerarios para Manuel Antonio">
-                                Ver itinerario <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg>
+                                Ver itinerario <svg class="icon">
+                                    <use href="#icon-arrow-right-long-line"></use>
+                                </svg>
                             </a>
                         </div>
                     </li>
                     <li class="destinations__card">
                         <picture>
-                            <source media="(max-width: 820px)" srcset="media/monteverde-neblina-movil.webp" type="image/webp">
+                            <source media="(max-width: 820px)" srcset="media/monteverde-neblina-movil.webp"
+                                type="image/webp">
                             <source srcset="media/monteverde-neblina.avif" type="image/avif">
                             <source srcset="media/monteverde-neblina.webp" type="image/webp">
                             <img loading="lazy" src="media/monteverde-neblina.jpg"
@@ -310,7 +351,9 @@
                         </picture>
                         <div class="destinations__content">
                             <h3 class="heading--sm">
-                                <span>La Fortuna <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg></span>
+                                <span>La Fortuna <svg class="icon">
+                                        <use href="#icon-arrow-right-long-line"></use>
+                                    </svg></span>
                                 <span>Monteverde</span>
                             </h3>
                             <p class="eyebrow">Duración aproximada · 3–4 horas</p>
@@ -321,7 +364,9 @@
                             </div>
                             <a href="planifica.html#itinerary" class="link-arrow"
                                 title="Ver itinerarios para Monteverde">
-                                Ver itinerario <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg>
+                                Ver itinerario <svg class="icon">
+                                    <use href="#icon-arrow-right-long-line"></use>
+                                </svg>
                             </a>
                         </div>
                     </li>
@@ -330,7 +375,9 @@
                     <p>Estos son algunos trayectos populares. Costa Rica ofrece muchas más combinaciones entre destinos.
                     </p>
                     <a class="btn btn--green" href="explora.html#region" title="Explorar más trayectos">Explorar más
-                        trayectos <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg></a>
+                        trayectos <svg class="icon">
+                            <use href="#icon-arrow-right-long-line"></use>
+                        </svg></a>
                 </div>
 
             </div>

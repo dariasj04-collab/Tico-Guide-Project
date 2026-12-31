@@ -1,3 +1,11 @@
+<!-- HOME PAGE
+     1. Icons (symbol)
+     2. Header and mobile menu
+     3. Hero and search bar
+     4. Destinations
+     5. Route carousel
+     6. Footer -->
+
 <!DOCTYPE html>
 <html lang="es">
 
@@ -75,10 +83,14 @@
                     <li><a class="header__nav-menu" href="muevete.html" title="Ir a Muévete">Muévete</a></li>
                     <li><a class="header__nav-menu" href="descubre.html" title="Ir a Descubre">Descubre</a></li>
                 </ul>
-                <button class="header__burger" type="button" id="trigger-menu" title="Abrir menú"><svg class="icon"><use href="#icon-menu-line"></use></svg></button>
+                <button class="header__burger" type="button" id="trigger-menu" title="Abrir menú"><svg class="icon">
+                        <use href="#icon-menu-line"></use>
+                    </svg></button>
                 <div class="popup-menu" id="popup-menu">
                     <button class="popup-menu__close" type="button" id="close-menu" title="Cerrar menú"><svg
-                            class="icon"><use href="#icon-close-line"></use></svg></button>
+                            class="icon">
+                            <use href="#icon-close-line"></use>
+                        </svg></button>
                     <ul class="popup-menu__nav anim-appear">
                         <li><a class="header__nav-menu heading--lg header__nav-menu--active" href="index.html"
                                 title="Ir a Inicio">Inicio</a></li>
@@ -92,10 +104,10 @@
                                 title="Ir a Descubre">Descubre</a></li>
                     </ul>
                 </div>
-
             </nav>
         </div>
     </header>
+    <!-- End Header -->
 
     <!------------ Hero Banner --------------->
 
@@ -108,9 +120,13 @@
                     <p>Destinos, rutas y consejos contados por quienes vivimos aquí.</p>
                     <div class="hero__links">
                         <a class="btn btn--light" href="explora.html#destination" title="Explorar destinos">Explorar
-                            destinos <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg></a>
+                            destinos <svg class="icon">
+                                <use href="#icon-arrow-right-long-line"></use>
+                            </svg></a>
                         <a class="btn btn--outline" href="planifica.html#itinerary"
-                            title="Planificar mi viaje">Planificar mi viaje <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg></a>
+                            title="Planificar mi viaje">Planificar mi viaje <svg class="icon">
+                                <use href="#icon-arrow-right-long-line"></use>
+                            </svg></a>
                     </div>
                 </div>
             </div>
@@ -148,10 +164,13 @@
                             <option value="14 días">14 días</option>
                         </select>
                     </div>
-                    <button class="btn btn--green" type="submit" title="Buscar itinerarios">Buscar<svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg></button>
+                    <button class="btn btn--green" type="submit" title="Buscar itinerarios">Buscar<svg class="icon">
+                            <use href="#icon-arrow-right-long-line"></use>
+                        </svg></button>
                 </form>
             </div>
         </section>
+        <!-- End Hero Banner -->
 
         <!------------ Destinations Section --------------->
 
@@ -176,7 +195,9 @@
                             <h3>Monteverde</h3>
                             <p>Bosque nuboso · 2–3 días</p>
                             <a class="link-arrow" href="explora.html#destination" title="Ver Monteverde">Ver guía del
-                                destino <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg></a>
+                                destino <svg class="icon">
+                                    <use href="#icon-arrow-right-long-line"></use>
+                                </svg></a>
                         </div>
                     </li>
 
@@ -193,13 +214,16 @@
                             <h3>Puerto Viejo</h3>
                             <p>Caribe y cultura · 3–4 días</p>
                             <a class="link-arrow" href="explora.html#destination" title="Ver Puerto Viejo">Ver guía del
-                                destino <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg></a>
+                                destino <svg class="icon">
+                                    <use href="#icon-arrow-right-long-line"></use>
+                                </svg></a>
                         </div>
                     </li>
 
                     <li class="destinations__card">
                         <picture>
-                            <source media="(max-width: 820px)" srcset="media/la-fortuna-arenal-movil.webp" type="image/webp">
+                            <source media="(max-width: 820px)" srcset="media/la-fortuna-arenal-movil.webp"
+                                type="image/webp">
                             <source srcset="media/la-fortuna-arenal.avif" type="image/avif">
                             <source srcset="media/la-fortuna-arenal.webp" type="image/webp">
                             <img loading="lazy" src="media/la-fortuna-arenal.jpg"
@@ -210,16 +234,21 @@
                             <h3>La Fortuna</h3>
                             <p>Volcán y termales · 2–3 días</p>
                             <a class="link-arrow" href="explora.html#destination" title="Ver La Fortuna en Explora">Ver
-                                guía del destino <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg></a>
+                                guía del destino <svg class="icon">
+                                    <use href="#icon-arrow-right-long-line"></use>
+                                </svg></a>
                         </div>
                     </li>
                 </ul>
                 <a class="btn btn--outline destinations__more" href="explora.html#destination"
                     title="Ver todos los destinos">
-                    Ver todos los destinos <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg>
+                    Ver todos los destinos <svg class="icon">
+                        <use href="#icon-arrow-right-long-line"></use>
+                    </svg>
                 </a>
             </div>
         </section>
+        <!-- End Destinations Section -->
 
         <!------------ Route Section --------------->
 
@@ -230,7 +259,8 @@
                         <div class="shape__block"></div>
                         <div class="route__slide" id="route-slide">
                             <picture>
-                                <source media="(max-width: 820px)" srcset="media/teleferico-movil.webp" type="image/webp">
+                                <source media="(max-width: 820px)" srcset="media/teleferico-movil.webp"
+                                    type="image/webp">
                                 <source srcset="media/teleferico.avif" type="image/avif">
                                 <source srcset="media/teleferico.webp" type="image/webp">
                                 <img loading="lazy" class="route__img shape__img" src="media/teleferico.jpg"
@@ -241,11 +271,15 @@
                     </div>
                     <div class="route__controls">
                         <button id="back-button" class="route__arrow" type="button" title="Foto anterior">
-                            <svg class="icon"><use href="#icon-arrow-left-long-line"></use></svg>
+                            <svg class="icon">
+                                <use href="#icon-arrow-left-long-line"></use>
+                            </svg>
                         </button>
                         <span id="route-counter" class="route__counter">01 / 03</span>
                         <button id="next-button" class="route__arrow" type="button" title="Foto siguiente">
-                            <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg>
+                            <svg class="icon">
+                                <use href="#icon-arrow-right-long-line"></use>
+                            </svg>
                         </button>
                     </div>
                 </div>
@@ -280,13 +314,14 @@
                     </ol>
 
                     <a href="planifica.html#itinerary" class="btn btn--light" title="Crear itinerario">
-                        Crear itinerario <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg>
+                        Crear itinerario <svg class="icon">
+                            <use href="#icon-arrow-right-long-line"></use>
+                        </svg>
                     </a>
                 </div>
-
             </div>
-
         </section>
+        <!-- End Route Section -->
     </main>
     <!--------------  Footer ---------------->
 
@@ -318,6 +353,7 @@
             </div>
         </div>
     </footer>
+    <!-- End Footer -->
 </body>
 
 </html>

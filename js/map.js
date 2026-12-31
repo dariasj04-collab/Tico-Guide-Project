@@ -1,3 +1,11 @@
+/* MAP
+   Shows the information of each region, automatically or by clicking the list or the map. Used on explora.html.
+   1. Regions information
+   2. Elements from the HTML
+   3. Show the region
+   4. Automatic timer
+   5. Click events */
+
 /* AI use: I used Claude (AI) to solve my doubts about how to sync the region list, the map markers and the card, and how to connect my code sections so the functions worked together */
 
 /* Array of objects, one object per region with all the card information to show in the HTML */

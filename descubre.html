@@ -1,3 +1,12 @@
+<!-- DESCUBRE PAGE
+     1. Icons (symbol)
+     2. Header and mobile menu
+     3. Hero
+     4. Stories and photo gallery
+     5. National parks
+     6. Visit advices
+     7. Footer -->
+
 <!DOCTYPE html>
 <html lang="es">
 
@@ -88,9 +97,14 @@
                     <li><a class="header__nav-menu header__nav-menu--active" href="descubre.html"
                             title="Ir a Descubre">Descubre</a></li>
                 </ul>
-                <button class="header__burger" type="button" id="trigger-menu" title="Abrir menú"><svg class="icon"><use href="#icon-menu-line"></use></svg></button>
+                <button class="header__burger" type="button" id="trigger-menu" title="Abrir menú"><svg class="icon">
+                        <use href="#icon-menu-line"></use>
+                    </svg></button>
                 <div class="popup-menu" id="popup-menu">
-                    <button class="popup-menu__close" type="button" id="close-menu" title="Cerrar menú"><svg class="icon"><use href="#icon-close-line"></use></svg></button>
+                    <button class="popup-menu__close" type="button" id="close-menu" title="Cerrar menú"><svg
+                            class="icon">
+                            <use href="#icon-close-line"></use>
+                        </svg></button>
                     <ul class="popup-menu__nav anim-appear">
                         <li><a class="header__nav-menu heading--lg" href="index.html" title="Ir a Inicio">Inicio</a>
                         </li>
@@ -131,7 +145,8 @@
                         <div class="shape shape--small">
                             <div class="shape__block"></div>
                             <picture>
-                                <source media="(max-width: 820px)" srcset="media/teatro-nacional-movil.webp" type="image/webp">
+                                <source media="(max-width: 820px)" srcset="media/teatro-nacional-movil.webp"
+                                    type="image/webp">
                                 <source srcset="media/teatro-nacional.avif" type="image/avif">
                                 <source srcset="media/teatro-nacional.webp" type="image/webp">
                                 <img loading="lazy" class="shape__img" src="media/teatro-nacional.jpg"
@@ -145,7 +160,10 @@
                         <h2>Más que “pura vida”</h2>
                         <p>Costumbres, expresiones y pequeñas claves para comprender la vida cotidiana costarricense.
                         </p>
-                        <a href="#park" class="link-arrow" title="Ver parques nacionales">Leer historia <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg></a>
+                        <a href="#park" class="link-arrow" title="Ver parques nacionales">Leer historia <svg
+                                class="icon">
+                                <use href="#icon-arrow-right-long-line"></use>
+                            </svg></a>
 
                         <div class="gallery">
                             <div class="gallery__header">
@@ -155,49 +173,62 @@
                             <div class="gallery__images">
                                 <div class="gallery__item">
                                     <picture>
-                                        <source media="(max-width: 820px)" srcset="media/rio-celeste-movil.webp" type="image/webp">
+                                        <source media="(max-width: 820px)" srcset="media/rio-celeste-movil.webp"
+                                            type="image/webp">
                                         <source srcset="media/rio-celeste.avif" type="image/avif">
                                         <source srcset="media/rio-celeste.webp" type="image/webp">
                                         <img loading="lazy" src="media/rio-celeste.jpg"
                                             alt="Catarata del río Celeste con su agua turquesa">
                                     </picture>
                                     <button class="gallery__expand" type="button" title="Ampliar foto de Río Celeste">
-                                        <svg class="icon"><use href="#icon-expand-diagonal-s-line"></use></svg>
+                                        <svg class="icon">
+                                            <use href="#icon-expand-diagonal-s-line"></use>
+                                        </svg>
                                     </button>
                                 </div>
                                 <div class="gallery__item">
                                     <picture>
-                                        <source media="(max-width: 820px)" srcset="media/nauyaca-movil.webp" type="image/webp">
+                                        <source media="(max-width: 820px)" srcset="media/nauyaca-movil.webp"
+                                            type="image/webp">
                                         <source srcset="media/nauyaca.avif" type="image/avif">
                                         <source srcset="media/nauyaca.webp" type="image/webp">
                                         <img loading="lazy" src="media/nauyaca.jpg"
                                             alt="Cataratas Nauyaca entre la vegetación">
                                     </picture>
                                     <button class="gallery__expand" type="button" title="Ampliar foto de Nauyaca">
-                                        <svg class="icon"><use href="#icon-expand-diagonal-s-line"></use></svg>
+                                        <svg class="icon">
+                                            <use href="#icon-expand-diagonal-s-line"></use>
+                                        </svg>
                                     </button>
                                 </div>
                                 <div class="gallery__item">
                                     <picture>
-                                        <source media="(max-width: 820px)" srcset="media/playa-conchal-movil.webp" type="image/webp">
+                                        <source media="(max-width: 820px)" srcset="media/playa-conchal-movil.webp"
+                                            type="image/webp">
                                         <source srcset="media/playa-conchal.avif" type="image/avif">
                                         <source srcset="media/playa-conchal.webp" type="image/webp">
                                         <img loading="lazy" src="media/playa-conchal.jpg"
                                             alt="Playa Conchal en Guanacaste, con arena clara de conchas y agua turquesa">
                                     </picture>
                                     <button class="gallery__expand" type="button" title="Ampliar foto de Playa Conchal">
-                                        <svg class="icon"><use href="#icon-expand-diagonal-s-line"></use></svg>
+                                        <svg class="icon">
+                                            <use href="#icon-expand-diagonal-s-line"></use>
+                                        </svg>
                                     </button>
                                 </div>
                             </div>
                             <div class="viewer" id="viewer">
                                 <button class="viewer__button viewer__button--close" type="button" id="viewer-close"
                                     title="Cerrar visor">
-                                    <svg class="icon"><use href="#icon-close-line"></use></svg>
+                                    <svg class="icon">
+                                        <use href="#icon-close-line"></use>
+                                    </svg>
                                 </button>
                                 <button class="viewer__button viewer__button--back" type="button" id="viewer-back"
                                     title="Foto anterior">
-                                    <svg class="icon"><use href="#icon-arrow-left-long-line"></use></svg>
+                                    <svg class="icon">
+                                        <use href="#icon-arrow-left-long-line"></use>
+                                    </svg>
                                 </button>
 
                                 <div class="viewer__content">
@@ -211,7 +242,9 @@
 
                                 <button class="viewer__button viewer__button--next" type="button" id="viewer-next"
                                     title="Foto siguiente">
-                                    <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg>
+                                    <svg class="icon">
+                                        <use href="#icon-arrow-right-long-line"></use>
+                                    </svg>
                                 </button>
                             </div>
                         </div>
@@ -234,7 +267,10 @@
                         <div class="descubre__content">
                             <span class="tag tag--dark">Gastronomía</span>
                             <h3 class="heading--sm">Sabores que cuentan historias</h3>
-                            <a href="#advice" class="link-arrow" title="Ver consejos para tu visita">Explorar <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg></a>
+                            <a href="#advice" class="link-arrow" title="Ver consejos para tu visita">Explorar <svg
+                                    class="icon">
+                                    <use href="#icon-arrow-right-long-line"></use>
+                                </svg></a>
                         </div>
                     </div>
 
@@ -248,7 +284,10 @@
                         <div class="descubre__content">
                             <span class="tag tag--dark">Naturaleza</span>
                             <h3 class="heading--sm">Una biodiversidad extraordinaria</h3>
-                            <a href="#park" class="link-arrow" title="Ver parques nacionales">Explorar <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg></a>
+                            <a href="#park" class="link-arrow" title="Ver parques nacionales">Explorar <svg
+                                    class="icon">
+                                    <use href="#icon-arrow-right-long-line"></use>
+                                </svg></a>
                         </div>
                     </div>
                 </div>
@@ -274,7 +313,9 @@
                             <p>Alajuela · Volcán y senderos</p>
                         </div>
                         <a class="parks__link" href="explora.html#region" title="Ver la región de Volcán Poás">
-                            <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg>
+                            <svg class="icon">
+                                <use href="#icon-arrow-right-long-line"></use>
+                            </svg>
                         </a>
                     </li>
 
@@ -287,7 +328,9 @@
                             <p>Península de Osa · Bosque lluvioso</p>
                         </div>
                         <a class="parks__link" href="explora.html#region" title="Ver la región de Corcovado">
-                            <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg>
+                            <svg class="icon">
+                                <use href="#icon-arrow-right-long-line"></use>
+                            </svg>
                         </a>
                     </li>
 
@@ -300,7 +343,9 @@
                             <p>Limón · Costa y arrecife</p>
                         </div>
                         <a class="parks__link" href="explora.html#region" title="Ver la región de Cahuita">
-                            <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg>
+                            <svg class="icon">
+                                <use href="#icon-arrow-right-long-line"></use>
+                            </svg>
                         </a>
                     </li>
 
@@ -313,7 +358,9 @@
                             <p>Cartago · Paisaje volcánico</p>
                         </div>
                         <a class="parks__link" href="explora.html#region" title="Ver la región de Irazú">
-                            <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg>
+                            <svg class="icon">
+                                <use href="#icon-arrow-right-long-line"></use>
+                            </svg>
                         </a>
                     </li>
                 </ul>
@@ -332,35 +379,48 @@
                     <li class="advices__card">
                         <div class="advices__content">
                             <span class="advices__icon advices__icon--yellow">
-                                <svg class="icon"><use href="#icon-store-line"></use></svg>
+                                <svg class="icon">
+                                    <use href="#icon-store-line"></use>
+                                </svg>
                             </span>
                             <h3 class="heading--sm">Apoyá negocios locales</h3>
                             <p>Elegí sodas, guías y comercios de las comunidades que visitás.</p>
                             <a class="advices__link link-arrow" href="muevete.html#advice"
-                                title="Ver más sobre negocios locales">Ver más <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg></a>
+                                title="Ver más sobre negocios locales">Ver más <svg class="icon">
+                                    <use href="#icon-arrow-right-long-line"></use>
+                                </svg></a>
                         </div>
                     </li>
 
                     <li class="advices__card">
                         <div class="advices__content">
                             <span class="advices__icon advices__icon--pink">
-                                <svg class="icon"><use href="#icon-leaf-line"></use></svg>
+                                <svg class="icon">
+                                    <use href="#icon-leaf-line"></use>
+                                </svg>
                             </span>
                             <h3 class="heading--sm">Respetá la vida silvestre</h3>
                             <p>Observá la fauna a distancia y nunca la alimentés ni la toqués.</p>
                             <a class="advices__link link-arrow" href="muevete.html#advice"
-                                title="Ver más sobre consejos de cuidado de vida silvestre">Ver más <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg></a>
+                                title="Ver más sobre consejos de cuidado de vida silvestre">Ver más <svg class="icon">
+                                    <use href="#icon-arrow-right-long-line"></use>
+                                </svg></a>
                         </div>
                     </li>
                     <li class="advices__card">
                         <div class="advices__content">
                             <span class="advices__icon advices__icon--mint">
-                                <svg class="icon"><use href="#icon-delete-bin-line"></use></svg>
+                                <svg class="icon">
+                                    <use href="#icon-delete-bin-line"></use>
+                                </svg>
                             </span>
                             <h3 class="heading--sm">Reducí tus residuos</h3>
                             <p>Llevá artículos reutilizables y dejá cada lugar como lo encontraste.</p>
                             <a class="advices__link link-arrow" href="muevete.html#advice"
-                                title="Ver más sobre consejos para cuidado del medio ambiente">Ver más <svg class="icon"><use href="#icon-arrow-right-long-line"></use></svg></a>
+                                title="Ver más sobre consejos para cuidado del medio ambiente">Ver más <svg
+                                    class="icon">
+                                    <use href="#icon-arrow-right-long-line"></use>
+                                </svg></a>
                         </div>
                     </li>
 

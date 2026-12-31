@@ -1,3 +1,11 @@
+/* CAROUSEL
+   Changes the route photos automatically or with the arrows. Used on index.html.
+   1. Photos and elements from the HTML
+   2. Show the photo, the counter and the active step
+   3. Next and previous photo
+   4. Automatic timer
+   5. Click events */
+
 /* Image paths of the photos shown in the carousel */
 const images = [
     'media/teleferico',
@@ -84,11 +92,11 @@ function stopInterval() {
 /* Lets the user change the photo by clicking the arrows and restarts the timer,
    so the photo doesn't change twice in a row */
 /* Each arrow has only one click listener. I had two on the next button and it skipped two photos. Claude (AI) helped me find it by checking the prototype and my code */
- function handleNext() {
+function handleNext() {
     nextImage()
     stopInterval()
     startInterval()
- }
+}
 
 function handleBack() {
     backImage()

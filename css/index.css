@@ -1,3 +1,16 @@
+/* TICO GUIDE STYLES
+   1. Fonts and animations
+   2. Root: colors, sizes, radius, details and fonts
+   3. Components: tags, buttons, links, icons and shapes
+   4. Header and mobile menu
+   5. Hero and search bar
+   6. Home: destinations and route
+   7. Footer
+   8. Explora: regions
+   9. Planifica: itineraries
+   10. Muevete: transport and advices
+   11. Descubre: stories, parks, visit advices and viewer */
+
 @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400..700&family=Poppins:wght@500;600&display=swap');
 
 @keyframes appear {
@@ -32,12 +45,19 @@
    /*========== Colors ===========*/
 
    --color-green: #205041;
+   /* Main color: text, titles, buttons and footer */
    --color-light: #F5F0E6;
+   /* Page background and text on green */
    --color-surface: #FFFBF3;
+   /* Card background */
    --color-mint: #C8DBC6;
+   /* Sections, tags and form fields */
    --color-pink: #F6C9DD;
+   /* Tags, cards and active map marker */
    --color-yellow: #FBE7A1;
+   /* Tags, cards and button on dark backgrounds */
    --color-coral: #EE716C;
+   /* Decoration only: shapes and menu line */
    --color-hero-overlay: linear-gradient(90deg, rgba(20, 52, 42, .88) 0%, rgba(20, 52, 42, .62) 55%, rgba(20, 52, 42, .25) 100%);
    --color-light-soft: rgba(245, 240, 230, .1);
    --color-light-line: rgba(245, 240, 230, .2);
@@ -164,8 +184,14 @@ h4,
    font: var(--font-h4);
 }
 
-h1, h2, h3, h4,
-.heading--xl, .heading--lg, .heading--md, .heading--sm {
+h1,
+h2,
+h3,
+h4,
+.heading--xl,
+.heading--lg,
+.heading--md,
+.heading--sm {
    line-height: 1.1;
 }
 
@@ -228,7 +254,7 @@ button {
    }
 }
 
-.tag-group{
+.tag-group {
    display: flex;
    flex-wrap: wrap;
    gap: var(--size-xs);
@@ -412,7 +438,7 @@ button {
    display: flex;
    gap: var(--size-lg);
 
-    @media (max-width: 820px) {
+   @media (max-width: 820px) {
       display: none;
    }
 }
@@ -527,7 +553,7 @@ button {
    background-color: var(--color-green);
 
    @media (max-width: 820px) {
-   background-image: var(--color-hero-overlay), url("../media/hero-inicio-movil.webp");
+      background-image: var(--color-hero-overlay), url("../media/hero-inicio-movil.webp");
    }
 }
 
@@ -540,7 +566,7 @@ button {
    background-size: cover;
 
    @media (max-width: 820px) {
-   background-image: var(--color-hero-overlay), url("../media/hero-planifica-movil.webp");
+      background-image: var(--color-hero-overlay), url("../media/hero-planifica-movil.webp");
    }
 }
 
@@ -551,7 +577,7 @@ button {
    background-size: cover;
 
    @media (max-width: 820px) {
-   background-image: var(--color-hero-overlay), url("../media/hero-muevete-movil.webp");
+      background-image: var(--color-hero-overlay), url("../media/hero-muevete-movil.webp");
    }
 
    & h1 {
@@ -570,7 +596,7 @@ button {
    background-size: cover;
 
    @media (max-width: 820px) {
-   background-image: var(--color-hero-overlay), url("../media/hero-explora-movil.webp");
+      background-image: var(--color-hero-overlay), url("../media/hero-explora-movil.webp");
    }
 }
 
@@ -581,7 +607,7 @@ button {
    background-size: cover;
 
    @media (max-width: 820px) {
-   background-image: var(--color-hero-overlay), url("../media/hero-descubre-movil.webp");
+      background-image: var(--color-hero-overlay), url("../media/hero-descubre-movil.webp");
    }
 }
 
@@ -629,7 +655,7 @@ button {
    flex-wrap: wrap;
 
    @media (max-width: 1000px) {
-   margin: -4rem var(--size-sm) 0;
+      margin: -4rem var(--size-sm) 0;
    }
 
    & h2 {
@@ -669,13 +695,13 @@ button {
       background-image: url(../media/flecha-select.svg);
       background-repeat: no-repeat;
       background-position: right var(--size-sm) center;
-      background-size: 1rem; 
-      
+      background-size: 1rem;
+
       &:focus {
-      outline: none;
-      background-color: var(--color-surface);
+         outline: none;
+         background-color: var(--color-surface);
       }
-   }  
+   }
 }
 
 
@@ -703,8 +729,8 @@ button {
    grid-template-columns: repeat(auto-fit, minmax(12.5rem, 1fr));
    gap: var(--size-md);
 
-    @media (max-width: 820px) {
-      grid-template-columns: 1fr; 
+   @media (max-width: 820px) {
+      grid-template-columns: 1fr;
    }
 
 }
@@ -758,7 +784,7 @@ button {
    display: grid;
    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
 
-    @media (max-width: 820px) {
+   @media (max-width: 820px) {
       grid-template-columns: 1fr;
    }
 
@@ -820,10 +846,10 @@ button {
    justify-content: center;
    align-items: flex-start;
 
-    @media (max-width: 820px) {
+   @media (max-width: 820px) {
       padding: var(--size-xl) var(--size-sm);
    }
-   
+
    & span {
       color: var(--color-yellow);
    }
@@ -870,7 +896,7 @@ button {
    gap: var(--size-xs);
 }
 
-.route__slide{
+.route__slide {
    transition: opacity .3s ease;
 }
 
@@ -944,7 +970,7 @@ button {
 
       &:active {
          opacity: 60%;
-      } 
+      }
    }
 }
 
@@ -1040,11 +1066,11 @@ button {
    flex-wrap: wrap;
 }
 
-.regions__map{
+.regions__map {
    position: relative;
    width: 100%;
 
-   & .regions__content-img{
+   & .regions__content-img {
       width: 100%;
    }
 }
@@ -1071,23 +1097,34 @@ button {
    }
 }
 
-.marker--valle { 
-   left: 54%; top: 43%; 
+.marker--valle {
+   left: 54%;
+   top: 43%;
 }
-.marker--guanacaste { 
-   left: 13%; top: 29%; 
+
+.marker--guanacaste {
+   left: 13%;
+   top: 29%;
 }
-.marker--puntarenas { 
-   left: 36%; top: 56%; 
+
+.marker--puntarenas {
+   left: 36%;
+   top: 56%;
 }
-.marker--osa { 
-   left: 69%; top: 77%; 
+
+.marker--osa {
+   left: 69%;
+   top: 77%;
 }
-.marker--limon { 
-   left: 77%; top: 38%; 
+
+.marker--limon {
+   left: 77%;
+   top: 38%;
 }
-.marker--arenal { 
-   left: 40%; top: 15%; 
+
+.marker--arenal {
+   left: 40%;
+   top: 15%;
 }
 
 .marker--active {
@@ -1147,7 +1184,7 @@ button {
    padding: var(--size-xl) var(--size-sm);
 }
 
-.itineraries__block {  
+.itineraries__block {
    display: flex;
    flex-direction: column;
    gap: var(--size-lg);
@@ -1166,7 +1203,7 @@ button {
    gap: var(--size-sm);
 
    @media (max-width: 820px) {
-      grid-template-columns: 1fr; 
+      grid-template-columns: 1fr;
    }
 }
 
@@ -1245,12 +1282,12 @@ button {
    color: var(--color-light);
    display: flex;
    align-items: center;
-   justify-content:center ;
+   justify-content: center;
    border-radius: 100%;
    font-size: 1.875rem;
 }
 
-.transport__value{
+.transport__value {
    font-weight: 600;
 }
 
@@ -1270,34 +1307,35 @@ button {
       display: block;
    }
 
-   & img{
-   height: 11.25rem;
-  }
+   & img {
+      height: 11.25rem;
+   }
 }
-.routes__more{
+
+.routes__more {
    display: flex;
    align-items: center;
    justify-content: space-between;
-   flex-wrap: wrap ;
+   flex-wrap: wrap;
    gap: var(--size-sm);
 }
 
 /*============ Advices Section==========*/
 
-.advices{
+.advices {
    background-color: var(--color-green);
    color: var(--color-light);
    padding: var(--size-xl) var(--size-sm);
 
 }
 
-.advices__block{
+.advices__block {
    display: flex;
    flex-direction: column;
    gap: var(--size-lg);
 }
 
-.advices__header{
+.advices__header {
    display: flex;
    flex-direction: column;
    gap: var(--size-sm);
@@ -1312,28 +1350,28 @@ button {
 
 }
 
-.advices__grid{
+.advices__grid {
    display: grid;
    grid-template-columns: repeat(auto-fit, minmax(12.5rem, 1fr));
    gap: var(--size-lg);
 
-    & span {
+   & span {
       color: var(--color-yellow);
       font-weight: 600;
    }
 
-    @media (max-width: 820px) {
-      grid-template-columns: 1fr; 
+   @media (max-width: 820px) {
+      grid-template-columns: 1fr;
    }
 
 }
 
-.advices__card{
+.advices__card {
    padding-top: var(--size-md);
    border-top: 2px solid var(--color-mint);
 }
 
-.advices__content{
+.advices__content {
    display: flex;
    flex-direction: column;
    gap: var(--size-xs);
@@ -1343,7 +1381,7 @@ button {
 /*=========== Descubre Section ============*/
 
 
-.descubre{
+.descubre {
    padding: var(--size-xl) var(--size-sm);
 }
 
@@ -1354,15 +1392,15 @@ button {
 }
 
 
-.descubre__card{
+.descubre__card {
    display: flex;
    flex-direction: column;
    border-radius: var(--radius-card);
-   
+
 
 }
 
-.descubre__card--story{
+.descubre__card--story {
    flex: 1 1 38.75rem;
    background-color: var(--color-surface);
    border: var(--border);
@@ -1373,25 +1411,25 @@ button {
 
 }
 
-.descubre__media{
+.descubre__media {
    background-color: var(--color-pink);
    padding: var(--size-lg) var(--size-xl);
-   border-radius: var(--radius-card) var(--radius-card) 0 0; 
+   border-radius: var(--radius-card) var(--radius-card) 0 0;
 
    & img {
-      height: 21.25rem;   
+      height: 21.25rem;
    }
 
 }
 
-.descubre__content{
+.descubre__content {
    display: flex;
    flex-direction: column;
    align-items: flex-start;
    gap: var(--size-sm);
 }
 
-.gallery{
+.gallery {
    width: 100%;
    padding-top: var(--size-md);
    display: flex;
@@ -1399,32 +1437,33 @@ button {
    gap: var(--size-sm);
 }
 
-.gallery__header{
+.gallery__header {
    display: flex;
    align-items: center;
    gap: var(--size-sm);
 }
 
-.gallery__images{
+.gallery__images {
    display: grid;
    grid-template-columns: repeat(auto-fit, minmax(6rem, 1fr));
    gap: var(--size-sm);
 }
 
-.gallery__item{
+.gallery__item {
    position: relative;
 
    & img {
-      height: 10.875rem;   /* 174px */
+      height: 10.875rem;
+      /* 174px */
       border-radius: var(--radius-card);
    }
 }
 
-.gallery__expand{
+.gallery__expand {
    position: absolute;
    right: var(--size-xs);
    bottom: var(--size-xs);
-   width: 2.5rem;         
+   width: 2.5rem;
    height: 2.5rem;
    border: none;
    border-radius: 50%;
@@ -1436,7 +1475,7 @@ button {
    cursor: pointer;
    transition: opacity .3s;
 
-   &:hover{
+   &:hover {
       opacity: 80%;
    }
 
@@ -1445,18 +1484,18 @@ button {
    }
 }
 
-.descubre__column{
+.descubre__column {
    flex: 1 1 20rem;
    display: flex;
    flex-direction: column;
    gap: var(--size-md);
 }
 
-.descubre__card--yellow{
+.descubre__card--yellow {
    background-color: var(--color-yellow);
 }
 
-.descubre__card--mint{
+.descubre__card--mint {
    background-color: var(--color-mint);
 }
 
@@ -1466,7 +1505,7 @@ button {
    flex: 1 1 0;
    gap: var(--size-md);
 
-   & img{
+   & img {
       max-height: 17rem;
       border-radius: var(--radius-card);
 
@@ -1476,24 +1515,24 @@ button {
 
 /*======= National Parks Section =========*/
 
-.parks{
+.parks {
    background-color: var(--color-mint);
    padding: var(--size-xl) var(--size-sm);
 }
 
-.parks__block{
-    gap: var(--size-lg);
-    display: flex;
-    flex-direction: column;
+.parks__block {
+   gap: var(--size-lg);
+   display: flex;
+   flex-direction: column;
 }
 
-.parks__header{
+.parks__header {
    display: flex;
    flex-direction: column;
    gap: var(--size-sm);
 }
 
-.parks__grid{
+.parks__grid {
    display: grid;
    grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
    gap: var(--size-sm);
@@ -1503,7 +1542,7 @@ button {
    }
 }
 
-.parks__card{
+.parks__card {
    background-color: var(--color-surface);
    border-radius: var(--radius-card);
    padding: var(--size-sm) var(--size-md);
@@ -1512,7 +1551,7 @@ button {
    align-items: center;
 }
 
-.parks__icon{
+.parks__icon {
    display: flex;
    width: 3rem;
    height: 3rem;
@@ -1521,12 +1560,12 @@ button {
    background-color: var(--color-green);
    border-radius: 50%;
 
-   & img{
+   & img {
       width: 1.375rem;
    }
 }
 
-.parks__content{
+.parks__content {
    display: flex;
    flex-direction: column;
    gap: var(--size-xs);
@@ -1534,7 +1573,7 @@ button {
 
 }
 
-.parks__link{
+.parks__link {
    border: var(--border-strong);
    border-radius: 50%;
    height: 3rem;
@@ -1544,7 +1583,7 @@ button {
    justify-content: center;
    transition: opacity .3s;
 
-   &:hover{
+   &:hover {
       opacity: 80%;
    }
 
@@ -1554,7 +1593,7 @@ button {
 }
 
 /*============ Visit Advices Section =============*/
-.advices__icon{
+.advices__icon {
    display: flex;
    width: 3.25rem;
    height: 3.25rem;
@@ -1562,25 +1601,25 @@ button {
    align-items: center;
    border-radius: 50%;
 
-   & svg{
+   & svg {
       color: var(--color-green);
    }
- 
+
 }
 
-.advices__icon--yellow{
+.advices__icon--yellow {
    background-color: var(--color-yellow);
 }
 
-.advices__icon--pink{
+.advices__icon--pink {
    background-color: var(--color-pink);
 }
 
-.advices__icon--mint{
+.advices__icon--mint {
    background-color: var(--color-mint);
 }
 
-.advices__link{
+.advices__link {
    color: var(--color-yellow);
    display: flex;
    flex-direction: row;
@@ -1668,4 +1707,3 @@ button {
    top: 50%;
    transform: translateY(-50%);
 }
-

@@ -1,3 +1,11 @@
+/* GALLERY
+   Opens the photos in full size. Used on descubre.html.
+   1. Photos and elements from the HTML
+   2. Show the photo in the viewer
+   3. Open the viewer
+   4. Next and previous photo
+   5. Close the viewer and click events */
+
 /* Image paths and names of the photos shown in the viewer */
 const photos = [
     {
